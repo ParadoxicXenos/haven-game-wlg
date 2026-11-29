@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://c5ir2p247yl0x" path="res://Scenes/platform.tscn" id="2_xgx5e"]
 [ext_resource type="PackedScene" uid="uid://d3ps0vqgnkl1n" path="res://Scenes/finish.tscn" id="3_uusmb"]
 [ext_resource type="PackedScene" uid="uid://cq80u1f0xb0km" path="res://Scenes/ded.tscn" id="4_3akqy"]
+[ext_resource type="PackedScene" uid="uid://d1j1yh1ocrmyj" path="res://Scenes/log.tscn" id="9_bku7o"]
 
 [node name="Levels" type="Node2D" unique_id=1159028874]
 script = ExtResource("1_p1uqq")
@@ -76,5 +77,9 @@ position = Vector2(8353, -426)
 
 [node name="Platform12" parent="." unique_id=231387182 instance=ExtResource("2_xgx5e")]
 position = Vector2(8928, -428)
+
+[node name="log" parent="." unique_id=1891971805 instance=ExtResource("9_bku7o")]
+position = Vector2(1770.9999, 323.99994)
+scale = Vector2(3.7879612, 3.7879612)
 
 [connection signal="new_level" from="Finish" to="." method="_on_finish_new_level"]
