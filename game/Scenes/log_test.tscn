@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://qw6n4k03fgvm"]
+
+[ext_resource type="PackedScene" uid="uid://c5ir2p247yl0x" path="res://Scenes/platform.tscn" id="1_ek6i3"]
+[ext_resource type="PackedScene" uid="uid://d1j1yh1ocrmyj" path="res://Scenes/log.tscn" id="2_aoece"]
+[ext_resource type="PackedScene" uid="uid://b0edelq78t3rx" path="res://Scenes/player.tscn" id="3_aoece"]
+
+[node name="log_test" type="Node2D" unique_id=1795658561]
+
+[node name="Platform" parent="." unique_id=1254454245 instance=ExtResource("1_ek6i3")]
+position = Vector2(219, 922)
+rotation = 0.27472633
+
+[node name="Platform2" parent="." unique_id=1246409742 instance=ExtResource("1_ek6i3")]
+position = Vector2(1461, 1222)
+rotation = -0.21855663
+
+[node name="log" parent="." unique_id=1891971805 node_paths=PackedStringArray("player") instance=ExtResource("2_aoece")]
+position = Vector2(792, 847)
+rotation = 0.2506721
+scale = Vector2(2.5199988, 2.5199988)
+player = NodePath("../Player")
+
+[node name="Player" parent="." unique_id=591414065 instance=ExtResource("3_aoece")]
+position = Vector2(66, 638)

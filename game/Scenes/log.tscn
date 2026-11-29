@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://d1j1yh1ocrmyj"]
+
+[ext_resource type="Script" uid="uid://mid17y7vkjdm" path="res://Scripts/log.gd" id="1_760gq"]
+[ext_resource type="Texture2D" uid="uid://dcgpwce33qx2" path="res://Art/plants & deco/costume6 (1).svg" id="1_wmk0c"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
+radius = 19.0
+height = 56.0
+
+[node name="log" type="Node2D" unique_id=1891971805]
+script = ExtResource("1_760gq")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=849278144]
+texture = ExtResource("1_wmk0c")
+
+[node name="entry" type="Area2D" parent="." unique_id=333247775]
+position = Vector2(-73, 4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="entry" unique_id=1497163484]
+position = Vector2(-2, -1)
+shape = SubResource("CapsuleShape2D_g4v7s")
+
+[node name="exit" type="Area2D" parent="." unique_id=1984758642]
+position = Vector2(74, 4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="exit" unique_id=1498155188]
+shape = SubResource("CapsuleShape2D_g4v7s")
+
+[node name="Timer" type="Timer" parent="." unique_id=598417132]
+wait_time = 0.3
+
+[connection signal="body_entered" from="entry" to="." method="_on_entry_entered"]
+[connection signal="body_entered" from="exit" to="." method="_on_exit_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
