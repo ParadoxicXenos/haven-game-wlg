@@ -54,7 +54,7 @@ texture = ExtResource("4_3thj1")
 
 [node name="Plant4" type="Sprite2D" parent="." unique_id=285341204]
 material = SubResource("ShaderMaterial_pahvb")
-position = Vector2(1300, 76)
+position = Vector2(1158, 83)
 texture = ExtResource("5_sgsje")
 
 [node name="Plant5" type="Sprite2D" parent="." unique_id=1935643438]

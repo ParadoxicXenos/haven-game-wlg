@@ -17,6 +17,8 @@ func _on_entry_entered(body: Node2D) -> void:
 		playerVelo = body.velocity
 		body.global_position = $exit/CollisionShape2D.global_position
 		body.velocity = playerVelo * 1.2
+		body.canSling = true
+		body.velocity.y = -500
 		canLog = false
 		$Timer.start(0.3)
 
@@ -26,8 +28,11 @@ func _on_exit_entered(body: Node2D) -> void:
 		var player_velo = body.velocity
 		body.global_position = $entry/CollisionShape2D.global_position
 		body.velocity = player_velo * 1.2
+		body.canSling = true
+		body.velocity.y = -500
 		canLog = false
 		$Timer.start(0.3)
+		print("2")
 
 
 func _on_timer_timeout() -> void:
