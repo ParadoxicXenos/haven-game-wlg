@@ -20,6 +20,9 @@ func _on_entry_entered(body: Node2D) -> void:
 		body.canSling = true
 		body.velocity.y = -500
 		canLog = false
+		$ParticleR.initial_velocity_min = abs(body.velocity.x) / 6
+		$ParticleR.initial_velocity_max = abs(body.velocity.x) / 5
+		$ParticleR.emitting = true
 		$Timer.start(0.3)
 
 
@@ -31,9 +34,13 @@ func _on_exit_entered(body: Node2D) -> void:
 		body.canSling = true
 		body.velocity.y = -500
 		canLog = false
+		$ParticleL.initial_velocity_min = abs(body.velocity.x) / 6
+		$ParticleL.initial_velocity_max = abs(body.velocity.x) / 5
+		$ParticleL.emitting = true
 		$Timer.start(0.3)
-		print("2")
 
 
 func _on_timer_timeout() -> void:
 	canLog = true
+	$ParticleL.emitting = false
+	$ParticleR.emitting = false

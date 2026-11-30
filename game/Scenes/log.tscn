@@ -2,10 +2,11 @@
 
 [ext_resource type="Script" uid="uid://mid17y7vkjdm" path="res://Scripts/log.gd" id="1_760gq"]
 [ext_resource type="Texture2D" uid="uid://dcgpwce33qx2" path="res://Art/plants & deco/costume6 (1).svg" id="1_wmk0c"]
+[ext_resource type="Texture2D" uid="uid://nnleojofj648" path="res://Art/plants & deco/costume19.svg" id="2_4r4l6"]
 
 [sub_resource type="Gradient" id="Gradient_jtc6d"]
-offsets = PackedFloat32Array(0, 0.35438597, 0.54385966, 0.6982456, 0.7894737, 0.8877193, 1)
-colors = PackedColorArray(0.9867516, 0.9867516, 0.9867516, 1, 0.9882353, 0.9882353, 0.9882353, 1, 0.99607843, 0.99607843, 0.99607843, 0.5764706, 1, 1, 1, 1, 1, 1, 1, 0.21568628, 1, 1, 1, 1, 1, 1, 1, 0)
+offsets = PackedFloat32Array(0, 0.75438595, 1)
+colors = PackedColorArray(0.9882353, 0.9882353, 0, 1, 1, 1, 0.24705882, 1, 1, 1, 0, 0)
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
 radius = 5.995
@@ -14,14 +15,33 @@ height = 11.99
 [node name="log" type="Node2D" unique_id=1891971805]
 script = ExtResource("1_760gq")
 
-[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1709893389]
+[node name="ParticleR" type="CPUParticles2D" parent="." unique_id=1709893389]
 position = Vector2(73, 4)
 scale = Vector2(0.51472986, 0.51472986)
+emitting = false
+texture = ExtResource("2_4r4l6")
+lifetime = 0.5
 emission_shape = 3
 emission_rect_extents = Vector2(1, 15)
+spread = 15.0
 gravity = Vector2(0, 0)
-initial_velocity_min = 80.25
-initial_velocity_max = 191.36
+initial_velocity_min = 300.0
+initial_velocity_max = 600.0
+color_ramp = SubResource("Gradient_jtc6d")
+
+[node name="ParticleL" type="CPUParticles2D" parent="." unique_id=1352145026]
+position = Vector2(-73.00001, 4)
+scale = Vector2(0.51472986, 0.51472986)
+emitting = false
+texture = ExtResource("2_4r4l6")
+lifetime = 0.5
+emission_shape = 3
+emission_rect_extents = Vector2(1, 15)
+direction = Vector2(-1, 0)
+spread = 15.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 300.0
+initial_velocity_max = 600.0
 color_ramp = SubResource("Gradient_jtc6d")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=849278144]
