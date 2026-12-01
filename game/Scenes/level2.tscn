@@ -25,7 +25,7 @@ scale = Vector2(7, 7)
 texture = ExtResource("1_dlanv")
 
 [node name="Finish" parent="." unique_id=1637848612 instance=ExtResource("2_styii")]
-position = Vector2(8271, 820)
+position = Vector2(8273, 836)
 
 [node name="Player" parent="." unique_id=591414065 instance=ExtResource("2_onqnr")]
 position = Vector2(930, 603)

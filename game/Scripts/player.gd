@@ -27,7 +27,7 @@ func _physics_process(delta: float) -> void:
 	for i in range(get_slide_collision_count()):
 			var collision = get_slide_collision(i)
 			var collider = collision.get_collider()
-			if collider is RigidBody2D:
+			if collider is ded:
 				velocity= Vector2(0,0)
 				slinging= false
 				global_position = $"../..".respawn

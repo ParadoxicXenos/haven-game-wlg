@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dayqktqvpgg2n"]
+
+[ext_resource type="Script" uid="uid://ctpmdytt5ed5h" path="res://Scripts/levels.gd" id="1_7ds5r"]
+[ext_resource type="PackedScene" uid="uid://ds0qq0c38lkx8" path="res://Scenes/Shader_Test.tscn" id="1_fmu3g"]
+[ext_resource type="Texture2D" uid="uid://dl7iogfl1gib0" path="res://Art/image.png" id="2_7ds5r"]
+[ext_resource type="PackedScene" uid="uid://b0edelq78t3rx" path="res://Scenes/player.tscn" id="3_liaj6"]
+[ext_resource type="PackedScene" uid="uid://d1j1yh1ocrmyj" path="res://Scenes/log.tscn" id="7_ghrvs"]
+
+[node name="Level3" type="Node2D" unique_id=1279187376]
+script = ExtResource("1_7ds5r")
+
+[node name="ShaderTest" parent="." unique_id=259047168 instance=ExtResource("1_fmu3g")]
+position = Vector2(1745, 536)
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=783642040]
+scroll_scale = Vector2(0.785, 0.785)
+repeat_size = Vector2(10080, 0)
+repeat_times = 658
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1087875622]
+position = Vector2(1085.9999, 768.99994)
+scale = Vector2(7, 7)
+texture = ExtResource("2_7ds5r")
+
+[node name="Player" parent="." unique_id=591414065 instance=ExtResource("3_liaj6")]
+script = null
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1536150338]
+position = Vector2(841, 999)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=719045394]
+position = Vector2(-841, -999)
+polygon = PackedVector2Array(4439, 1012, 8558, 1012, 8558, 1517, 4415, 1517)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1593787991]
+position = Vector2(-1777, -880)
+polygon = PackedVector2Array(3181, 515, 3181, 1342, 4457, 1353, 4415, 871, 3990, 871, 3933, 719, 3720, 727, 3665, 514)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=2138806912]
+position = Vector2(-1777, -880)
+polygon = PackedVector2Array(750, -2477, 1774, -2661, 528, -1153, 408.34137, 487.3201, 532, 747, 684.64746, 821, 1585, 821, 1585, 679, 1884, 679, 1885, 816, 2196, 816, 2197, 486, 2551, 486, 2552, 1399, -506, 1433, -228, -902)
+
+[node name="log" parent="." unique_id=1891971805 instance=ExtResource("7_ghrvs")]
+position = Vector2(6432, 891.00006)
