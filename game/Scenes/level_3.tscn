@@ -3,11 +3,19 @@
 [ext_resource type="Script" uid="uid://ctpmdytt5ed5h" path="res://Scripts/levels.gd" id="1_7ds5r"]
 [ext_resource type="PackedScene" uid="uid://ds0qq0c38lkx8" path="res://Scenes/Shader_Test.tscn" id="1_fmu3g"]
 [ext_resource type="Texture2D" uid="uid://dl7iogfl1gib0" path="res://Art/image.png" id="2_7ds5r"]
+[ext_resource type="PackedScene" uid="uid://6giv7denuhj6" path="res://Scenes/finito.tscn" id="2_qf6rc"]
 [ext_resource type="PackedScene" uid="uid://b0edelq78t3rx" path="res://Scenes/player.tscn" id="3_liaj6"]
 [ext_resource type="PackedScene" uid="uid://d1j1yh1ocrmyj" path="res://Scenes/log.tscn" id="7_ghrvs"]
 
+[sub_resource type="Curve2D" id="Curve2D_qf6rc"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 9134, -649, 721.0501, -314.64005, -721.0501, 314.64005, 6637, -783, 647.8914, -307.86328, -647.8914, 307.86328, 5468, 188, 634.1065, 0, -634.1065, 0, 3406, 347, 0, 0, 0, 0, 966, 541)
+}
+point_count = 5
+
 [node name="Level3" type="Node2D" unique_id=1279187376]
 script = ExtResource("1_7ds5r")
+nextLevel = ExtResource("2_qf6rc")
 
 [node name="ShaderTest" parent="." unique_id=259047168 instance=ExtResource("1_fmu3g")]
 position = Vector2(1745, 536)
@@ -40,5 +48,24 @@ polygon = PackedVector2Array(3181, 515, 3181, 1342, 4457, 1353, 4415, 871, 3990,
 position = Vector2(-1777, -880)
 polygon = PackedVector2Array(750, -2477, 1774, -2661, 528, -1153, 408.34137, 487.3201, 532, 747, 684.64746, 821, 1585, 821, 1585, 679, 1884, 679, 1885, 816, 2196, 816, 2197, 486, 2551, 486, 2552, 1399, -506, 1433, -228, -902)
 
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=646132693]
+position = Vector2(9996, 204)
+scale = Vector2(4, 4)
+polygon = PackedVector2Array(629.25, -62.25, 629.25, 131.25, 1452, 131.25, 1445.25, -298.25, 1261.75, -295, 1202.75, -226, 1052, -219.5, 1055.25, -72)
+
 [node name="log" parent="." unique_id=1891971805 instance=ExtResource("7_ghrvs")]
 position = Vector2(6432, 891.00006)
+
+[node name="log2" parent="." unique_id=1812679581 instance=ExtResource("7_ghrvs")]
+position = Vector2(10960, 512)
+
+[node name="Path2D" type="Path2D" parent="." unique_id=1972955]
+curve = SubResource("Curve2D_qf6rc")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=934215825]
+position = Vector2(966.00006, 541)
+rotation = 3.0345771
+progress = 8669.827
+
+[node name="Camera2D" type="Camera2D" parent="Path2D/PathFollow2D" unique_id=283709010]
+zoom = Vector2(0.6, 0.6)

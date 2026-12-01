@@ -10,6 +10,12 @@
 [ext_resource type="PackedScene" uid="uid://cq80u1f0xb0km" path="res://Scenes/ded.tscn" id="4_3akqy"]
 [ext_resource type="PackedScene" uid="uid://d1j1yh1ocrmyj" path="res://Scenes/log.tscn" id="9_bku7o"]
 
+[sub_resource type="Curve2D" id="Curve2D_bku7o"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 9134, -649, 721.0501, -314.64005, -721.0501, 314.64005, 6637, -783, 647.8914, -307.86328, -647.8914, 307.86328, 5468, 188, 634.1065, 0, -634.1065, 0, 3406, 347, 0, 0, 0, 0, 966, 541)
+}
+point_count = 5
+
 [node name="Levels" type="Node2D" unique_id=1159028874]
 script = ExtResource("1_p1uqq")
 nextLevel = ExtResource("2_j0k6p")
@@ -80,5 +86,16 @@ position = Vector2(8928, -428)
 
 [node name="log" parent="." unique_id=1891971805 instance=ExtResource("9_bku7o")]
 position = Vector2(1770.9999, 323.99994)
+
+[node name="Path2D" type="Path2D" parent="." unique_id=1256695269]
+curve = SubResource("Curve2D_bku7o")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=1975573180]
+position = Vector2(966.00006, 541)
+rotation = 3.0345771
+progress = 8669.827
+
+[node name="Camera2D" type="Camera2D" parent="Path2D/PathFollow2D" unique_id=1229001965]
+zoom = Vector2(0.6, 0.6)
 
 [connection signal="new_level" from="Finish" to="." method="_on_finish_new_level"]

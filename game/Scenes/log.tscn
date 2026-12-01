@@ -13,7 +13,7 @@ radius = 5.995
 height = 11.99
 
 [node name="log" type="Node2D" unique_id=1891971805]
-scale = Vector2(3.5, 3.5)
+scale = Vector2(4, 4)
 script = ExtResource("1_760gq")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=523732493]
@@ -21,7 +21,7 @@ scale = Vector2(0.9999998, 0.9999998)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=616234599]
 scale = Vector2(0.99999994, 0.99999994)
-polygon = PackedVector2Array(-70, -19.428572, 71.71429, -19.428572, 50.57143, -6.8571434, 50.57143, 13.714287, 70.28572, 26.285715, -70.571434, 26.285715, -52.857143, 16, -52.000004, -6.571429)
+polygon = PackedVector2Array(-70, -19.428572, 71.71429, -19.428572, 43.50001, -10.500003, 45.25001, 19.750004, 70.28572, 26.285715, -70.571434, 26.285715, -43.75001, 19.000004, -42.75001, -11.000003)
 
 [node name="ParticleR" type="CPUParticles2D" parent="." unique_id=1709893389]
 position = Vector2(73, 4)
