@@ -18,15 +18,26 @@ func _ready() -> void:
 	$Player/CharacterBody2D/AnimatedSprite2D.visible = false
 	$Player/CharacterBody2D/arrow.visible = false
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	pathFollow.progress_ratio = smoothstep(1, 0, pathPos)
-	pathCam.make_current()
+	if pathCam.is_enabled() :
+		pathCam.make_current()
 	
 	if (pathPos < 1.2) :
 		pathPos += 0.003
+		if Input.is_action_just_pressed("AlterIntro") :
+			pathPos = 1.5
 	else :
 		playerCam.enabled = true
 		pathCam.enabled = false
 		$Player/CharacterBody2D.set_physics_process(true)
 		$Player/CharacterBody2D/AnimatedSprite2D.visible = true
 		$Player/CharacterBody2D/arrow.visible = true
+		if Input.is_action_just_pressed("AlterIntro") :
+			pathPos = 0
+			pathFollow.progress_ratio = 1
+			playerCam.enabled = false
+			pathCam.enabled = true
+			$Player/CharacterBody2D.set_physics_process(false)
+			$Player/CharacterBody2D/AnimatedSprite2D.visible = false
+			$Player/CharacterBody2D/arrow.visible = false
