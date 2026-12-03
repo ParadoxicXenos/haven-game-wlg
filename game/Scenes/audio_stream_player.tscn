@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dupalm5ioxfig"]
+
+[ext_resource type="AudioStream" uid="uid://cd38udl83mvhe" path="res://Art/proteus21-flowtrail-115525.mp3" id="1_g84o6"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" unique_id=1825672735]
+stream = ExtResource("1_g84o6")
+autoplay = true

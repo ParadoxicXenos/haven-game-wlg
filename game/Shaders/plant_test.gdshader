@@ -23,7 +23,7 @@ void fragment() {
 	float windStrength = strength;
 	float wind =  sin(TIME - (spritePos.x / -500.0)) * sin(TIME * 2.83 - (spritePos.x / -500.0));
 	
-	float playerAddAngle = playerInteraction * (player_pos.x - spritePos.x) / 120.0;
+	float playerAddAngle = (playerInteraction * (player_pos.x - spritePos.x) / 120.0) * strength;
 	float angle = playerAddAngle + distance(vec2(0.5, 1), vec2(UV)) * wind * windStrength;
 	
 	vec2 inVec = UV - vec2(0.5, 1);

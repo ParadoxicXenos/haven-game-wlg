@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bcd4r4lg077xq"
-path="res://.godot/imported/Grass1 (2).svg-93bd1302bb866327a5ab84263b672d7c.ctex"
+uid="uid://dkl33dumjoi2r"
+path="res://.godot/imported/Grass1 (3).svg-7870fec92b3c124c2ed7fbd425d6a1da.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/plants & deco/Grass1 (2).svg"
-dest_files=["res://.godot/imported/Grass1 (2).svg-93bd1302bb866327a5ab84263b672d7c.ctex"]
+source_file="res://Art/plants & deco/Grass1 (3).svg"
+dest_files=["res://.godot/imported/Grass1 (3).svg-7870fec92b3c124c2ed7fbd425d6a1da.ctex"]
 
 [params]
 
@@ -38,6 +38,6 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=4.0
+svg/scale=1.0
 editor/scale_with_editor_scale=false
 editor/convert_colors_with_editor_theme=false

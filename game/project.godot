@@ -17,6 +17,10 @@ run/max_fps=1000
 boot_splash/bg_color=Color(0, 0.41568628, 0, 1)
 config/icon="res://icon.svg"
 
+[autoload]
+
+AudioStreamPlayerGlobal="*uid://dupalm5ioxfig"
+
 [debug]
 
 settings/stdout/print_fps=true

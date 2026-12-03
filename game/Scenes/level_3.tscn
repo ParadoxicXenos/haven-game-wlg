@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://6giv7denuhj6" path="res://Scenes/finito.tscn" id="2_qf6rc"]
 [ext_resource type="PackedScene" uid="uid://b0edelq78t3rx" path="res://Scenes/player.tscn" id="3_liaj6"]
 [ext_resource type="PackedScene" uid="uid://d1j1yh1ocrmyj" path="res://Scenes/log.tscn" id="7_ghrvs"]
+[ext_resource type="Texture2D" uid="uid://bryahpe0raxoi" path="res://Art/plants & deco/costume1 (2).svg" id="8_hed5s"]
+[ext_resource type="Texture2D" uid="uid://dkl33dumjoi2r" path="res://Art/plants & deco/Grass1 (3).svg" id="9_hed5s"]
 [ext_resource type="Texture2D" uid="uid://sijwaoigcth8" path="res://Art/plants & deco/RedMushroom2 (1).svg" id="10_8jhox"]
 [ext_resource type="Texture2D" uid="uid://dpxek0up50p0i" path="res://Art/just floor stuff/new/costume6 (3).svg" id="10_fxnjf"]
 [ext_resource type="Texture2D" uid="uid://d23yoy8udhg2a" path="res://Art/just floor stuff/new/shadow/costume8 (5).svg" id="10_kgmqw"]
@@ -18,13 +20,16 @@
 [ext_resource type="Texture2D" uid="uid://dfdna82tw6vqr" path="res://Art/just floor stuff/new/shadow/costume10 (1).svg" id="13_hed5s"]
 [ext_resource type="Texture2D" uid="uid://cmchamwydhk44" path="res://Art/just floor stuff/new/costume5 (5).svg" id="13_ki8bc"]
 [ext_resource type="Texture2D" uid="uid://c7hv1rtmoyv6s" path="res://Art/just floor stuff/new/costume4 (1).svg" id="14_nbwsh"]
-[ext_resource type="Texture2D" uid="uid://bcd4r4lg077xq" path="res://Art/plants & deco/Grass1 (2).svg" id="14_xjeco"]
 [ext_resource type="Texture2D" uid="uid://8q122ln37vwv" path="res://Art/just floor stuff/new/shadow/costume13 (1).svg" id="14_yykrm"]
 [ext_resource type="Texture2D" uid="uid://cmxkifi2ev40g" path="res://Art/plants & deco/Plant (5).svg" id="15_xjeco"]
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fkybt"]
+shader = ExtResource("13_fxnjf")
+shader_parameter/strength = 0.1430000067925
+
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_j77fg"]
 shader = ExtResource("13_fxnjf")
-shader_parameter/strength = 3.0070001428325
+shader_parameter/strength = 0.8030000381425
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ki8bc"]
 shader = ExtResource("13_fxnjf")
@@ -72,6 +77,20 @@ position = Vector2(1085.9999, 768.99994)
 scale = Vector2(7, 7)
 texture = ExtResource("2_7ds5r")
 
+[node name="PlantsBack" type="Marker2D" parent="." unique_id=1087757159]
+position = Vector2(-88, 271)
+
+[node name="Costume1(1)" type="Sprite2D" parent="PlantsBack" unique_id=1408575015]
+material = SubResource("ShaderMaterial_fkybt")
+position = Vector2(312, 36)
+texture = ExtResource("8_hed5s")
+
+[node name="Costume1(1)2" type="Sprite2D" parent="PlantsBack" unique_id=844887094]
+material = SubResource("ShaderMaterial_fkybt")
+position = Vector2(-326, 2)
+rotation = 0.5235988
+texture = ExtResource("8_hed5s")
+
 [node name="Player" parent="." unique_id=591414065 instance=ExtResource("3_liaj6")]
 script = null
 
@@ -101,65 +120,42 @@ position = Vector2(6288, 419.00006)
 [node name="log2" parent="." unique_id=1812679581 instance=ExtResource("7_ghrvs")]
 position = Vector2(10816, 40)
 
-[node name="Plants" type="Marker2D" parent="." unique_id=1297239268]
+[node name="PlantsFront" type="Marker2D" parent="." unique_id=1297239268]
 position = Vector2(-88, 271)
 
-[node name="Plant4" type="Sprite2D" parent="Plants" unique_id=2063162577]
+[node name="Plant5" type="Sprite2D" parent="PlantsFront" unique_id=1659291484]
 material = SubResource("ShaderMaterial_j77fg")
-texture = ExtResource("14_xjeco")
+position = Vector2(-75, 132)
+texture = ExtResource("9_hed5s")
 
-[node name="Plant5" type="Sprite2D" parent="Plants" unique_id=1659291484]
-material = SubResource("ShaderMaterial_j77fg")
-position = Vector2(-34, 7)
-texture = ExtResource("14_xjeco")
-
-[node name="Plant6" type="Sprite2D" parent="Plants" unique_id=1501770766]
-material = SubResource("ShaderMaterial_j77fg")
-position = Vector2(123.5, 26.5)
-texture = ExtResource("14_xjeco")
-
-[node name="Plant13" type="Sprite2D" parent="Plants" unique_id=1969356471]
-material = SubResource("ShaderMaterial_j77fg")
-position = Vector2(744, -141)
-texture = ExtResource("14_xjeco")
-
-[node name="Plant7" type="Sprite2D" parent="Plants" unique_id=1816609440]
-material = SubResource("ShaderMaterial_j77fg")
-position = Vector2(89.5, 33.49994)
-texture = ExtResource("14_xjeco")
-
-[node name="Plant8" type="Sprite2D" parent="Plants" unique_id=2077589028]
-material = SubResource("ShaderMaterial_j77fg")
-position = Vector2(45, 12)
-texture = ExtResource("14_xjeco")
-
-[node name="Plant9" type="Sprite2D" parent="Plants" unique_id=83156593]
+[node name="Plant9" type="Sprite2D" parent="PlantsFront" unique_id=83156593]
 material = SubResource("ShaderMaterial_ki8bc")
 position = Vector2(611, -109)
 texture = ExtResource("15_xjeco")
 
-[node name="Plant10" type="Sprite2D" parent="Plants" unique_id=1772429802]
+[node name="Plant10" type="Sprite2D" parent="PlantsFront" unique_id=1772429802]
 material = SubResource("ShaderMaterial_ki8bc")
 position = Vector2(1044, 38.99994)
 rotation = -0.5235988
 texture = ExtResource("15_xjeco")
 
-[node name="Plant11" type="Sprite2D" parent="Plants" unique_id=1728316817]
+[node name="Plant11" type="Sprite2D" parent="PlantsFront" unique_id=1728316817]
 material = SubResource("ShaderMaterial_yykrm")
 position = Vector2(1274, -231.99997)
 scale = Vector2(0.48782563, 0.48782563)
 texture = ExtResource("10_8jhox")
 
-[node name="Plant12" type="Sprite2D" parent="Plants" unique_id=273339661]
+[node name="Plant" type="Sprite2D" parent="PlantsFront" unique_id=994934590]
+material = SubResource("ShaderMaterial_2awvy")
+position = Vector2(1427, -235)
+scale = Vector2(0.48782563, 0.48782563)
+texture = ExtResource("11_hed5s")
+
+[node name="Plant12" type="Sprite2D" parent="PlantsFront" unique_id=273339661]
 material = SubResource("ShaderMaterial_yykrm")
 position = Vector2(923.0001, 102.99994)
 scale = Vector2(0.48782563, 0.48782563)
 texture = ExtResource("10_8jhox")
-
-[node name="Plant" type="Sprite2D" parent="Plants/Plant12" unique_id=994934590]
-material = SubResource("ShaderMaterial_2awvy")
-position = Vector2(1033.1558, -692.8704)
-texture = ExtResource("11_hed5s")
 
 [node name="PointLight2D" type="PointLight2D" parent="." unique_id=333049738]
 visible = false
