@@ -107,10 +107,17 @@ curve = SubResource("Curve2D_mhlpv")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=1808132901]
 position = Vector2(965.99994, 540.99994)
-rotation = -2.7094798
 progress = 8669.827
+rotates = false
 
 [node name="Camera2D" type="Camera2D" parent="Path2D/PathFollow2D" unique_id=1341806346]
 zoom = Vector2(0.6, 0.6)
+
+[node name="ColorRect" type="ColorRect" parent="Path2D/PathFollow2D/Camera2D" unique_id=606092114]
+offset_left = -1641.0
+offset_top = -904.0
+offset_right = 1644.0
+offset_bottom = 935.0
+color = Color(0, 0, 0, 1)
 
 [connection signal="new_level" from="Finish" to="." method="_on_finish_new_level"]

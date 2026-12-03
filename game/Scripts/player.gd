@@ -125,3 +125,4 @@ func _physics_process(delta: float) -> void:
 				
 	# send player vel to the motion blur shader
 	RenderingServer.global_shader_parameter_set("player_move_dir", velocity)
+	RenderingServer.global_shader_parameter_set("player_pos", global_position)

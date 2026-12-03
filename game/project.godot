@@ -165,3 +165,7 @@ player_move_dir={
 "type": "vec2",
 "value": Vector2(0, 0)
 }
+player_pos={
+"type": "vec2",
+"value": Vector2(0, 0)
+}

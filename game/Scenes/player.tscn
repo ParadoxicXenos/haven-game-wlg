@@ -70,5 +70,4 @@ wait_time = 0.5
 one_shot = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1784460874 groups=["player"]]
-visible = false
 shape = SubResource("CapsuleShape2D_g4v7s")

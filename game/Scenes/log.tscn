@@ -21,7 +21,7 @@ scale = Vector2(0.9999998, 0.9999998)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=616234599]
 scale = Vector2(0.99999994, 0.99999994)
-polygon = PackedVector2Array(-70, -19.428572, 71.71429, -19.428572, 43.50001, -10.500003, 45.25001, 19.750004, 70.28572, 26.285715, -70.571434, 26.285715, -43.75001, 19.000004, -42.75001, -11.000003)
+polygon = PackedVector2Array(-64.250015, -19.750004, 64.000015, -20.000004, 44.25001, -16.000004, 45.25001, 24.000006, 70.28572, 26.285715, -65.500015, 27.000006, -42.00001, 23.250006, -41.50001, -14.500004)
 
 [node name="ParticleR" type="CPUParticles2D" parent="." unique_id=1709893389]
 position = Vector2(73, 4)
