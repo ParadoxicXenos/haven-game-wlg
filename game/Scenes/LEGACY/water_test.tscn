@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://cdtpa644vuqrx"]
+
+[ext_resource type="Shader" uid="uid://b04cqkmbb53xs" path="res://Shaders/Water.gdshader" id="1_pny6v"]
+[ext_resource type="PackedScene" uid="uid://c5ir2p247yl0x" path="res://Scenes/platform.tscn" id="2_caa4v"]
+[ext_resource type="PackedScene" uid="uid://b0edelq78t3rx" path="res://Scenes/player.tscn" id="3_73230"]
+
+[sub_resource type="Gradient" id="Gradient_j0p37"]
+offsets = PackedFloat32Array(0, 0.5330739, 0.8793774, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.23735408, 0.23735408, 0.23735408, 1, 0.6020978, 0.6020978, 0.6020978, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ct27o"]
+frequency = 0.0435
+
+[sub_resource type="NoiseTexture3D" id="NoiseTexture3D_hq7pu"]
+noise = SubResource("FastNoiseLite_ct27o")
+color_ramp = SubResource("Gradient_j0p37")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_u0f01"]
+shader = ExtResource("1_pny6v")
+shader_parameter/noise_texture_1 = SubResource("NoiseTexture3D_hq7pu")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(1836.8322, 1096.4082)
+
+[node name="Plant Test" type="Node2D" unique_id=86835074]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=791136988 groups=["watuh"]]
+material = SubResource("ShaderMaterial_u0f01")
+offset_left = 9.9999695
+offset_top = -20.0
+offset_right = 1846.4067
+offset_bottom = 1070.5173
+scale = Vector2(1.044431, 1.0068617)
+
+[node name="Area2D" type="Area2D" parent="ColorRect" unique_id=1271877965 groups=["watuh"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ColorRect/Area2D" unique_id=308985664 groups=["watuh"]]
+position = Vector2(908.4161, 558.2041)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="Platform" parent="." unique_id=1254454245 instance=ExtResource("2_caa4v")]
+position = Vector2(-308, 72)
+
+[node name="Platform2" parent="." unique_id=1865790727 instance=ExtResource("2_caa4v")]
+position = Vector2(2240, 81)
+
+[node name="Platform3" parent="." unique_id=1602517617 instance=ExtResource("2_caa4v")]
+position = Vector2(-100, 382)
+rotation = -1.5650704
+
+[node name="Platform3" parent="Platform3" unique_id=1002659171 instance=ExtResource("2_caa4v")]
+position = Vector2(-403.90176, 18.313019)
+rotation = -0.0082576275
+
+[node name="Platform3" parent="Platform3/Platform3" unique_id=1515034792 instance=ExtResource("2_caa4v")]
+position = Vector2(-403.90176, 18.313019)
+rotation = -1.587879
+
+[node name="Platform3" parent="Platform3/Platform3/Platform3" unique_id=1386291217 instance=ExtResource("2_caa4v")]
+position = Vector2(-403.90176, 18.313019)
+rotation = -3.0876756
+
+[node name="Platform3" parent="Platform3/Platform3/Platform3/Platform3" unique_id=669564484 instance=ExtResource("2_caa4v")]
+position = Vector2(1661.0858, -819.0735)
+rotation = -4.7260914
+
+[node name="Platform3" parent="Platform3/Platform3/Platform3/Platform3/Platform3" unique_id=502305701 instance=ExtResource("2_caa4v")]
+position = Vector2(796.07153, 1111.8379)
+rotation = -4.7260914
+
+[node name="Platform3" parent="Platform3/Platform3/Platform3/Platform3/Platform3/Platform3" unique_id=729148146 instance=ExtResource("2_caa4v")]
+position = Vector2(-1129.3177, 247.79584)
+rotation = -4.7260914
+
+[node name="Platform3" parent="Platform3/Platform3/Platform3/Platform3/Platform3/Platform3/Platform3" unique_id=1832462632 instance=ExtResource("2_caa4v")]
+position = Vector2(-202.1167, -571.38855)
+rotation = -4.7260914
+
+[node name="Platform3" parent="Platform3/Platform3/Platform3/Platform3/Platform3/Platform3/Platform3/Platform3" unique_id=836392071 instance=ExtResource("2_caa4v")]
+position = Vector2(374.37268, -14.326347)
+rotation = -3.3881555
+
+[node name="Player" parent="." unique_id=591414065 instance=ExtResource("3_73230")]
+position = Vector2(-322, -245)
+rotation = -0.0008810474

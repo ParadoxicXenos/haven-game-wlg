@@ -4,12 +4,12 @@ extends CharacterBody2D
 
 var canSling = true
 var canMove = true
-const inWater = false
-const SPEED = 160.0
-const GRAVITY = 2000.0
-const DRAG = 0.9
-const FLYMULT = 3.0
-const JUMP_VELOCITY = -1000.0
+var inWater = false
+var SPEED = 160.0
+var GRAVITY = 2000.0
+var DRAG = 0.9
+var FLYMULT = 3.0
+var JUMP_VELOCITY = -1000.0
 # in water constants
 #const inWater = true
 #const SPEED = 40.0
@@ -31,6 +31,18 @@ func _ready():
 	if Input.get_connected_joypads().size() > 0:
 		controller = true
 func _physics_process(delta: float) -> void:
+	if inWater == false:
+		SPEED = 160.0
+		GRAVITY = 2000.0
+		DRAG = 0.9
+		FLYMULT = 3.0
+		JUMP_VELOCITY = -1000.0
+	elif inWater == true:
+		SPEED = 40.0
+		GRAVITY = 500.0
+		DRAG = 0.95
+		FLYMULT = 1
+		JUMP_VELOCITY = -700.0
 	$Camera2D/Label.text = "FPS: %d" % Engine.get_frames_per_second()
 
 	for i in range(get_slide_collision_count()):
@@ -131,7 +143,18 @@ func _physics_process(delta: float) -> void:
 				$Timer.start()
 			if collider is RigidBody2D:
 				global_position = $"../..".respawn
-				
 	# send player vel to the motion blur shader
 	RenderingServer.global_shader_parameter_set("player_move_dir", velocity)
 	RenderingServer.global_shader_parameter_set("player_pos", global_position)
+
+
+func _on_area_2d_area_entered(area: Area2D) -> void:
+	if area.is_in_group("watuh"):
+		print("IN WATUH")
+		inWater = true
+
+
+func _on_area_2d_area_exited(area: Area2D) -> void:
+	if area.is_in_group("watuh"):
+		print("LEAVE WATUH")
+		inWater = false

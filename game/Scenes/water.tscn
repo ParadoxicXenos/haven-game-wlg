@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://dg6uy1egnnh2o"]
+
+[ext_resource type="Shader" uid="uid://b04cqkmbb53xs" path="res://Shaders/Water.gdshader" id="1_slmpt"]
+
+[sub_resource type="Gradient" id="Gradient_j0p37"]
+offsets = PackedFloat32Array(0, 0.5330739, 0.8793774, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.23735408, 0.23735408, 0.23735408, 1, 0.6020978, 0.6020978, 0.6020978, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ct27o"]
+frequency = 0.0435
+
+[sub_resource type="NoiseTexture3D" id="NoiseTexture3D_hq7pu"]
+noise = SubResource("FastNoiseLite_ct27o")
+color_ramp = SubResource("Gradient_j0p37")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_u0f01"]
+shader = ExtResource("1_slmpt")
+shader_parameter/noise_texture_1 = SubResource("NoiseTexture3D_hq7pu")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(1836.8322, 1096.4082)
+
+[node name="water" type="Node2D" unique_id=86835074]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=791136988 groups=["watuh"]]
+material = SubResource("ShaderMaterial_u0f01")
+offset_left = 9.9999695
+offset_top = -20.0
+offset_right = 1846.4067
+offset_bottom = 1070.5173
+scale = Vector2(1.044431, 1.0068617)
+
+[node name="Area2D" type="Area2D" parent="ColorRect" unique_id=1271877965 groups=["watuh"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ColorRect/Area2D" unique_id=308985664 groups=["watuh"]]
+position = Vector2(908.4161, 558.2041)
+shape = SubResource("RectangleShape2D_g4v7s")
