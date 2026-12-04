@@ -4,10 +4,19 @@ extends CharacterBody2D
 
 var canSling = true
 var canMove = true
-const SPEED = 160.0
-const GRAVITY = 2000.0
-const FLYMULT = 3.0
-const JUMP_VELOCITY = -1000.0
+#const inWater = false
+#const SPEED = 160.0
+#const GRAVITY = 2000.0
+#const DRAG = 0.9
+#const FLYMULT = 3.0
+#const JUMP_VELOCITY = -1000.0
+# in water constants
+const inWater = true
+const SPEED = 40.0
+const GRAVITY = 500.0
+const DRAG = 0.95
+const FLYMULT = 1
+const JUMP_VELOCITY = -700.0
 var xSpeed = 0
 var arrowSpeed : Vector2
 var slinging = false
@@ -78,9 +87,9 @@ func _physics_process(delta: float) -> void:
 				$AnimatedSprite2D.flip_h = true
 			elif direction > 0:
 				$AnimatedSprite2D.flip_h = false
-		velocity.x *= 0.9
+		velocity.x *= DRAG
 
-	if is_on_floor() :
+	if (is_on_floor() || inWater) :
 		slingCancels = 0
 		canSling = true
 		
