@@ -2323,7 +2323,6 @@ rotation = 4.712389
 texture = ExtResource("12_j77fg")
 
 [node name="Path2D" type="Path2D" parent="." unique_id=1972955]
-visible = false
 position = Vector2(-144, -472)
 curve = SubResource("Curve2D_qf6rc")
 

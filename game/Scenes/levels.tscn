@@ -1376,6 +1376,10 @@ position = Vector2(7081, 439)
 rotation = 2.6179938
 texture = ExtResource("13_88fv2")
 
+[node name="Costume14(3)3" type="Sprite2D" parent="Level Green/5" unique_id=1318637731]
+position = Vector2(9130, 135)
+texture = ExtResource("10_x2875")
+
 [node name="Platform Raw" type="Marker2D" parent="." unique_id=108221097]
 
 [node name="Platform4" parent="Platform Raw" unique_id=2042911040 instance=ExtResource("2_xgx5e")]
@@ -1456,9 +1460,5 @@ offset_top = -904.0
 offset_right = 1644.0
 offset_bottom = 935.0
 color = Color(0, 0, 0, 1)
-
-[node name="Costume14(3)" type="Sprite2D" parent="." unique_id=548506800]
-position = Vector2(9130, 135)
-texture = ExtResource("10_x2875")
 
 [connection signal="new_level" from="Finish" to="." method="_on_finish_new_level"]
