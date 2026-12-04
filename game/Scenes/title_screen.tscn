@@ -150,7 +150,7 @@ texture = ExtResource("16_wqg3q")
 
 [node name="Plant13" type="Sprite2D" parent="Plants Front" unique_id=576636737]
 material = SubResource("ShaderMaterial_4ko3s")
-position = Vector2(-357.6453, 1214.5403)
+position = Vector2(-354.6453, 1219.7363)
 rotation = -0.5235988
 texture = ExtResource("16_wqg3q")
 
