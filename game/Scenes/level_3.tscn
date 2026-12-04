@@ -117,9 +117,6 @@ point_count = 7
 script = ExtResource("1_7ds5r")
 nextLevel = ExtResource("2_qf6rc")
 
-[node name="ShaderTest" parent="." unique_id=259047168 instance=ExtResource("1_fmu3g")]
-position = Vector2(1601, 64)
-
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=783642040]
 scroll_scale = Vector2(0.785, 0.785)
 scroll_offset = Vector2(-144, -472)
@@ -299,6 +296,9 @@ position = Vector2(6288, 419.00006)
 [node name="log2" parent="." unique_id=1812679581 instance=ExtResource("7_ghrvs")]
 position = Vector2(10816, 40)
 
+[node name="Finish" parent="." unique_id=1637848612 instance=ExtResource("17_rybab")]
+position = Vector2(16129, -571)
+
 [node name="PlantsFront" type="Marker2D" parent="." unique_id=1297239268]
 position = Vector2(-88, 271)
 
@@ -374,6 +374,13 @@ texture = ExtResource("13_nrv0r")
 [node name="Plant2" type="Sprite2D" parent="PlantsFront" unique_id=703480563]
 material = SubResource("ShaderMaterial_g6bfm")
 position = Vector2(6607, 189.00029)
+rotation = 0.2617994
+scale = Vector2(0.49492723, 0.49492723)
+texture = ExtResource("14_rybab")
+
+[node name="Plant3" type="Sprite2D" parent="PlantsFront" unique_id=366519556]
+material = SubResource("ShaderMaterial_g6bfm")
+position = Vector2(11192, -397.99982)
 rotation = 0.2617994
 scale = Vector2(0.49492723, 0.49492723)
 texture = ExtResource("14_rybab")
@@ -466,6 +473,31 @@ texture = ExtResource("9_hed5s")
 [node name="Grass1(3)13" type="Sprite2D" parent="PlantsFront" unique_id=832433478]
 material = SubResource("ShaderMaterial_rybab")
 position = Vector2(14357, 153)
+texture = ExtResource("9_hed5s")
+
+[node name="Grass1(3)15" type="Sprite2D" parent="PlantsFront" unique_id=168134940]
+material = SubResource("ShaderMaterial_rybab")
+position = Vector2(16206, -782)
+texture = ExtResource("9_hed5s")
+
+[node name="Grass1(3)17" type="Sprite2D" parent="PlantsFront" unique_id=645016344]
+material = SubResource("ShaderMaterial_rybab")
+position = Vector2(16166, -774)
+texture = ExtResource("9_hed5s")
+
+[node name="Grass1(3)21" type="Sprite2D" parent="PlantsFront" unique_id=2005278564]
+material = SubResource("ShaderMaterial_rybab")
+position = Vector2(16123, -773)
+texture = ExtResource("9_hed5s")
+
+[node name="Grass1(3)22" type="Sprite2D" parent="PlantsFront" unique_id=1129699660]
+material = SubResource("ShaderMaterial_rybab")
+position = Vector2(16235, -765)
+texture = ExtResource("9_hed5s")
+
+[node name="Grass1(3)23" type="Sprite2D" parent="PlantsFront" unique_id=1435726750]
+material = SubResource("ShaderMaterial_rybab")
+position = Vector2(16283, -757)
 texture = ExtResource("9_hed5s")
 
 [node name="Grass1(3)14" type="Sprite2D" parent="PlantsFront" unique_id=196987465]
@@ -570,9 +602,6 @@ offset_top = 179.0
 offset_right = 2115.754
 offset_bottom = 1551.5818
 scale = Vector2(1.044431, 1.0068617)
-
-[node name="Finish" parent="." unique_id=1637848612 instance=ExtResource("17_rybab")]
-position = Vector2(16129, -571)
 
 [node name="Ded Stuff" type="Marker2D" parent="." unique_id=323986881]
 
@@ -2039,8 +2068,8 @@ texture = ExtResource("10_fxnjf")
 [node name="4" type="Marker2D" parent="PlatformGreen" unique_id=1861040687]
 
 [node name="Costume14(3)" type="Sprite2D" parent="PlatformGreen/4" unique_id=212439902]
-position = Vector2(11742, -281.5)
-rotation = -3.1415927
+position = Vector2(11732, -290)
+rotation = -6.2831855
 texture = ExtResource("12_j77fg")
 
 [node name="Costume2(7)" type="Sprite2D" parent="PlatformGreen/4" unique_id=986593657]
@@ -2340,5 +2369,8 @@ offset_top = -904.0
 offset_right = 1644.0
 offset_bottom = 935.0
 color = Color(0, 0, 0, 1)
+
+[node name="ShaderTest" parent="." unique_id=259047168 instance=ExtResource("1_fmu3g")]
+position = Vector2(1601, 64)
 
 [connection signal="new_level" from="Finish" to="." method="_on_finish_new_level"]

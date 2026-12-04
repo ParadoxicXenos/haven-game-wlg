@@ -21,7 +21,7 @@ shader = ExtResource("1_pny6v")
 shader_parameter/noise_texture_1 = SubResource("NoiseTexture3D_hq7pu")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
-size = Vector2(1836.8322, 1096.4082)
+size = Vector2(1836.8322, 984.24646)
 
 [node name="Plant Test" type="Node2D" unique_id=86835074]
 
@@ -36,7 +36,7 @@ scale = Vector2(1.044431, 1.0068617)
 [node name="Area2D" type="Area2D" parent="ColorRect" unique_id=1271877965 groups=["watuh"]]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ColorRect/Area2D" unique_id=308985664 groups=["watuh"]]
-position = Vector2(908.4161, 558.2041)
+position = Vector2(908.4161, 614.285)
 shape = SubResource("RectangleShape2D_g4v7s")
 
 [node name="Platform" parent="." unique_id=1254454245 instance=ExtResource("2_caa4v")]

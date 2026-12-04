@@ -42,7 +42,7 @@ shader_parameter/strength = 0.8
 
 [sub_resource type="Curve2D" id="Curve2D_bku7o"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 9134, -649, 721.0501, -314.64005, -721.0501, 314.64005, 6637, -783, 647.8914, -307.86328, -647.8914, 307.86328, 5468, 188, 634.1065, 0, -634.1065, 0, 3406, 347, 0, 0, 0, 0, 966, 541)
+"points": PackedVector2Array(0, 0, 0, 0, 9221, -82, 387.45493, -64.44365, -387.45493, 64.44365, 6530, -221, 442.17438, -196.66489, -442.17438, 196.66489, 5468, 188, 634.1065, 0, -634.1065, 0, 3406, 347, 0, 0, 0, 0, 966, 541)
 }
 point_count = 5
 
@@ -50,9 +50,6 @@ point_count = 5
 script = ExtResource("1_p1uqq")
 nextLevel = ExtResource("2_j0k6p")
 respawn = Vector2(963, 539)
-
-[node name="ShaderTest" parent="." unique_id=259047168 instance=ExtResource("1_3akqy")]
-position = Vector2(1745, 536)
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=1792178268]
 scroll_scale = Vector2(0.785, 0.785)
@@ -112,6 +109,9 @@ polygon = PackedVector2Array(4634, 632, 5606, 632, 5932.5234, 315.8151, 6133, 32
 
 [node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="Level Hitbox" unique_id=2092618318]
 polygon = PackedVector2Array(7007, 19, 9330, 22, 9341, 319, 8833, 789, 7960, 799, 7494, 544, 6972, 499)
+
+[node name="Finish" parent="." unique_id=1637848612 instance=ExtResource("3_uusmb")]
+position = Vector2(9217, -91)
 
 [node name="Plants Front" type="Marker2D" parent="." unique_id=1159046143]
 position = Vector2(963, 539)
@@ -1390,57 +1390,54 @@ position = Vector2(5676, -535)
 rotation = -0.7853982
 scale = Vector2(0.99999994, 0.99999994)
 
-[node name="Bride" type="Marker2D" parent="." unique_id=446683477]
+[node name="Bridge" type="Marker2D" parent="." unique_id=446683477]
 position = Vector2(-0.00048828125, 0)
 
-[node name="A" type="Marker2D" parent="Bride" unique_id=561478315]
+[node name="A" type="Marker2D" parent="Bridge" unique_id=561478315]
 
-[node name="Costume2(7)" type="Sprite2D" parent="Bride/A" unique_id=805864390]
+[node name="Costume2(7)" type="Sprite2D" parent="Bridge/A" unique_id=805864390]
 position = Vector2(6597.001, 621)
 rotation = -1.0471976
 texture = ExtResource("11_byaam")
 
-[node name="Costume4(1)" type="Sprite2D" parent="Bride/A" unique_id=1502693479]
+[node name="Costume4(1)" type="Sprite2D" parent="Bridge/A" unique_id=1502693479]
 position = Vector2(6621.9995, 437)
 rotation = -0.5235988
 texture = ExtResource("9_4big3")
 
-[node name="Costume2(7)2" type="Sprite2D" parent="Bride/A" unique_id=65187187]
+[node name="Costume2(7)2" type="Sprite2D" parent="Bridge/A" unique_id=65187187]
 position = Vector2(6792.0005, 550.00024)
 rotation = 2.6179938
 texture = ExtResource("11_byaam")
 
-[node name="Costume5(5)" type="Sprite2D" parent="Bride/A" unique_id=142000187]
+[node name="Costume5(5)" type="Sprite2D" parent="Bridge/A" unique_id=142000187]
 position = Vector2(7029.0005, 318)
 rotation = -0.7853982
 texture = ExtResource("12_iolxa")
 
-[node name="Costume2(7)3" type="Sprite2D" parent="Bride/A" unique_id=1920872539]
+[node name="Costume2(7)3" type="Sprite2D" parent="Bridge/A" unique_id=1920872539]
 position = Vector2(6242, 726)
 texture = ExtResource("11_byaam")
 
-[node name="B" type="Marker2D" parent="Bride" unique_id=1384557479]
+[node name="B" type="Marker2D" parent="Bridge" unique_id=1384557479]
 
-[node name="Costume2(7)4" type="Sprite2D" parent="Bride/B" unique_id=1788284539]
+[node name="Costume2(7)4" type="Sprite2D" parent="Bridge/B" unique_id=1788284539]
 position = Vector2(6050, -802)
 texture = ExtResource("11_byaam")
 
-[node name="Costume5(5)2" type="Sprite2D" parent="Bride/B" unique_id=1904842463]
+[node name="Costume5(5)2" type="Sprite2D" parent="Bridge/B" unique_id=1904842463]
 position = Vector2(6410.0005, -827.0001)
 rotation = -2.8797934
 texture = ExtResource("12_iolxa")
 
-[node name="Costume6(3)" type="Sprite2D" parent="Bride/B" unique_id=1340467153]
+[node name="Costume6(3)" type="Sprite2D" parent="Bridge/B" unique_id=1340467153]
 position = Vector2(6669, -778)
 texture = ExtResource("13_88fv2")
 
-[node name="Costume7(2)" type="Sprite2D" parent="Bride/B" unique_id=422760687]
+[node name="Costume7(2)" type="Sprite2D" parent="Bridge/B" unique_id=422760687]
 position = Vector2(6903, -715.00024)
 rotation = -2.6179938
 texture = ExtResource("17_dupmk")
-
-[node name="Finish" parent="." unique_id=1637848612 instance=ExtResource("3_uusmb")]
-position = Vector2(9217, -91)
 
 [node name="Path2D" type="Path2D" parent="." unique_id=1256695269]
 curve = SubResource("Curve2D_bku7o")
@@ -1454,11 +1451,13 @@ rotates = false
 zoom = Vector2(0.6, 0.6)
 
 [node name="ColorRect" type="ColorRect" parent="Path2D/PathFollow2D/Camera2D" unique_id=293108796]
-visible = false
 offset_left = -1641.0
 offset_top = -904.0
 offset_right = 1644.0
 offset_bottom = 935.0
 color = Color(0, 0, 0, 1)
+
+[node name="ShaderTest" parent="." unique_id=259047168 instance=ExtResource("1_3akqy")]
+position = Vector2(1745, 536)
 
 [connection signal="new_level" from="Finish" to="." method="_on_finish_new_level"]
