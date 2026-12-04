@@ -11,11 +11,11 @@
 [ext_resource type="Texture2D" uid="uid://dc2kjw0s0lthc" path="res://Art/Title3.svg" id="7_0061g"]
 [ext_resource type="Texture2D" uid="uid://1blchau4llq5" path="res://Art/Title4.svg" id="8_8mikk"]
 [ext_resource type="Script" uid="uid://ljmqo8f6bh2b" path="res://Scripts/animated_sprite_2d.gd" id="9_0061g"]
-[ext_resource type="Texture2D" uid="uid://cjvp7wdxsvf41" path="res://Art/New Button1.svg" id="10_sqelc"]
 [ext_resource type="Texture2D" uid="uid://d23yoy8udhg2a" path="res://Art/just floor stuff/new/shadow/costume8 (5).svg" id="11_k1y01"]
 [ext_resource type="Texture2D" uid="uid://cd0qt4sxmj2m4" path="res://Art/just floor stuff/new/shadow/costume11 (1).svg" id="11_vqgqr"]
-[ext_resource type="Texture2D" uid="uid://c8a0wqyw575sb" path="res://Art/New Button2.svg" id="11_w5sh6"]
 [ext_resource type="Texture2D" uid="uid://dfdna82tw6vqr" path="res://Art/just floor stuff/new/shadow/costume10 (1).svg" id="12_4blwa"]
+[ext_resource type="Texture2D" uid="uid://dm52qfhyucaj5" path="res://Art/New Button2 (1).svg" id="12_sjffk"]
+[ext_resource type="Texture2D" uid="uid://bx1nl8ksskx5b" path="res://Art/New Button5 (1).svg" id="12_v1jwd"]
 [ext_resource type="Texture2D" uid="uid://8q122ln37vwv" path="res://Art/just floor stuff/new/shadow/costume13 (1).svg" id="13_vqgqr"]
 [ext_resource type="Texture2D" uid="uid://c0oyxptw7buov" path="res://Art/plants & deco/BrownMushroom1 (1).svg" id="14_h6bk8"]
 [ext_resource type="Texture2D" uid="uid://dpxek0up50p0i" path="res://Art/just floor stuff/new/costume6 (3).svg" id="14_pcucl"]
@@ -110,9 +110,9 @@ offset_left = 361.0
 offset_top = 553.0
 offset_right = 843.0
 offset_bottom = 772.0
-texture_normal = ExtResource("10_sqelc")
-texture_pressed = ExtResource("10_sqelc")
-texture_hover = ExtResource("11_w5sh6")
+texture_normal = ExtResource("12_v1jwd")
+texture_pressed = ExtResource("12_v1jwd")
+texture_hover = ExtResource("12_sjffk")
 
 [node name="Plants Front" type="Marker2D" parent="." unique_id=647792147]
 position = Vector2(1044, -23.999985)
