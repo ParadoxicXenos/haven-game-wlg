@@ -27,11 +27,13 @@ void fragment() {
 	
 	float waveSpeed = 4.0;
 	
-	if (UV.y < (sin(TIME * waveSpeed * 1.6 + world_position.x * 0.02) * sin(TIME * waveSpeed * 1.4  + world_position.x * 0.00923) * sin(TIME * waveSpeed + world_position.x * 0.0221) + 1.0) / 20.0){
+	float surfaceY = (sin(TIME * waveSpeed * 1.6 + world_position.x * 0.02) * sin(TIME * waveSpeed * 1.4  + world_position.x * 0.00923) * sin(TIME * waveSpeed + world_position.x * 0.0221) + 1.0);
+	
+	if (UV.y * 2.0 < surfaceY / 20.0){
 		bgTexture.a = 0.0;
 	}
 	
-	if (UV.y < ((sin(TIME * waveSpeed * 1.6 + world_position.x * 0.02) * sin(TIME * waveSpeed * 1.4  + world_position.x * 0.00923) * sin(TIME * waveSpeed + world_position.x * 0.0221) + 1.0) / 30.0) + 0.034){
+	if (UV.y * 2.0 < (surfaceY / 30.0) + 0.034){
 		bgTexture.r += 0.4;
 		bgTexture.g += 0.4;
 		bgTexture.b += 0.4;

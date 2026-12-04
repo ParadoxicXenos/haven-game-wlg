@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://c0oyxptw7buov" path="res://Art/plants & deco/BrownMushroom1 (1).svg" id="2_qcheo"]
 [ext_resource type="Texture2D" uid="uid://bl8u6n7rlks0" path="res://Art/plants & deco/BrownMushroom2 (1).svg" id="3_d4m1i"]
 [ext_resource type="Texture2D" uid="uid://bx47gf0od23a3" path="res://Art/plants & deco/Bush (1).svg" id="4_3thj1"]
-[ext_resource type="Texture2D" uid="uid://bcd4r4lg077xq" path="res://Art/plants & deco/Grass1 (2).svg" id="5_sgsje"]
+[ext_resource type="Texture2D" uid="uid://dkl33dumjoi2r" path="res://Art/plants & deco/Grass1 (3).svg" id="5_jaivq"]
 [ext_resource type="Texture2D" uid="uid://cmxkifi2ev40g" path="res://Art/plants & deco/Plant (5).svg" id="6_uqe4p"]
 [ext_resource type="Texture2D" uid="uid://ub1gyrgktgqo" path="res://Art/plants & deco/RedMushroom1 (1).svg" id="7_lp6qv"]
 [ext_resource type="Texture2D" uid="uid://sijwaoigcth8" path="res://Art/plants & deco/RedMushroom2 (1).svg" id="8_hq7pu"]
@@ -14,6 +14,7 @@
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_pahvb"]
 shader = ExtResource("1_qcheo")
+shader_parameter/strength = 0.8
 
 [sub_resource type="Gradient" id="Gradient_tb8wi"]
 offsets = PackedFloat32Array(0, 0.14385965, 0.82807016, 1)
@@ -54,8 +55,8 @@ texture = ExtResource("4_3thj1")
 
 [node name="Plant4" type="Sprite2D" parent="." unique_id=285341204]
 material = SubResource("ShaderMaterial_pahvb")
-position = Vector2(1158, 83)
-texture = ExtResource("5_sgsje")
+position = Vector2(1173, 225)
+texture = ExtResource("5_jaivq")
 
 [node name="Plant5" type="Sprite2D" parent="." unique_id=1935643438]
 material = SubResource("ShaderMaterial_pahvb")
