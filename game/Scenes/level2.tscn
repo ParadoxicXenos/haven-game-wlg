@@ -63,10 +63,6 @@ script = ExtResource("1_lgosu")
 nextLevel = ExtResource("2_7k4fu")
 respawn = Vector2(930, 603)
 
-[node name="ShaderTest MOVE BACK TO FRONT" parent="." unique_id=259047168 instance=ExtResource("5_onqnr")]
-visible = false
-position = Vector2(355, 58)
-
 [node name="Parallax2D2" type="Parallax2D" parent="." unique_id=19314612]
 scroll_scale = Vector2(0.785, 0.785)
 scroll_offset = Vector2(-144, -472)
@@ -2428,5 +2424,8 @@ angle_min = -720.0
 angle_max = 720.0
 hue_variation_min = -1.0
 hue_variation_max = 1.0
+
+[node name="ShaderTest" parent="." unique_id=259047168 instance=ExtResource("5_onqnr")]
+position = Vector2(355, 58)
 
 [connection signal="new_level" from="Finish" to="." method="_on_finish_new_level"]
