@@ -37,7 +37,7 @@ func _physics_process(delta: float) -> void:
 		DRAG = 0.9
 		FLYMULT = 3.0
 		JUMP_VELOCITY = -1000.0
-	elif inWater == true:
+	else:
 		SPEED = 40.0
 		GRAVITY = 500.0
 		DRAG = 0.95
@@ -153,7 +153,9 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 		print("IN WATUH")
 		inWater = true
 		$AudioStreamPlayer.stream = load("res://Audio/flutie8211-jumping-into-swimming-pool-438546.mp3")
-		$AudioStreamPlayer.play(0.92)
+		$AudioStreamPlayer.play(0.92)		
+		velocity.y *= 0.4
+
 
 func _on_area_2d_area_exited(area: Area2D) -> void:
 	if area.is_in_group("watuh"):

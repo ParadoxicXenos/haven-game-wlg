@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://b8efl55b7wf3y"]
 
-[ext_resource type="Texture2D" uid="uid://dl7iogfl1gib0" path="res://Art/image.png" id="1_klylv"]
 [ext_resource type="Script" uid="uid://dq6j5or54jh4m" path="res://Scripts/title_screen.gd" id="1_twnyg"]
+[ext_resource type="Texture2D" uid="uid://c3x55tyxxtaev" path="res://Art/imgonline-com-ua-TextureSeamless-ZHG3H7SLvNrhF.png" id="2_ne8fx"]
+[ext_resource type="Texture2D" uid="uid://dm4sff47ja0ut" path="res://Art/backdrop3 (1).svg" id="3_1sbh8"]
 [ext_resource type="Shader" uid="uid://d0kcuni0a7l6j" path="res://Shaders/plant_test.gdshader" id="3_sjffk"]
 [ext_resource type="PackedScene" uid="uid://ck78qorhe885u" path="res://Scenes/daven_menu.tscn" id="4_twnyg"]
 [ext_resource type="Texture2D" uid="uid://ub1gyrgktgqo" path="res://Art/plants & deco/RedMushroom1 (1).svg" id="4_v1jwd"]
@@ -17,7 +18,6 @@
 [ext_resource type="Texture2D" uid="uid://dm52qfhyucaj5" path="res://Art/New Button2 (1).svg" id="12_sjffk"]
 [ext_resource type="Texture2D" uid="uid://bx1nl8ksskx5b" path="res://Art/New Button5 (1).svg" id="12_v1jwd"]
 [ext_resource type="Texture2D" uid="uid://8q122ln37vwv" path="res://Art/just floor stuff/new/shadow/costume13 (1).svg" id="13_vqgqr"]
-[ext_resource type="Texture2D" uid="uid://c0oyxptw7buov" path="res://Art/plants & deco/BrownMushroom1 (1).svg" id="14_h6bk8"]
 [ext_resource type="Texture2D" uid="uid://dpxek0up50p0i" path="res://Art/just floor stuff/new/costume6 (3).svg" id="14_pcucl"]
 [ext_resource type="Texture2D" uid="uid://dvqwc3mm7852a" path="res://Art/just floor stuff/new/costume14 (3).svg" id="15_2txeq"]
 [ext_resource type="Texture2D" uid="uid://bx47gf0od23a3" path="res://Art/plants & deco/Bush (1).svg" id="15_wp86v"]
@@ -28,7 +28,6 @@
 [ext_resource type="Texture2D" uid="uid://bryahpe0raxoi" path="res://Art/plants & deco/costume1 (2).svg" id="18_h5cty"]
 [ext_resource type="Texture2D" uid="uid://bj8omu0etfu6l" path="res://Art/just floor stuff/new/costume7 (2).svg" id="18_q8b6m"]
 [ext_resource type="Texture2D" uid="uid://d3evcnrb7kng" path="res://Art/plants & deco/costume2 (8).svg" id="19_wsud6"]
-[ext_resource type="Texture2D" uid="uid://sijwaoigcth8" path="res://Art/plants & deco/RedMushroom2 (1).svg" id="20_gf25o"]
 [ext_resource type="Texture2D" uid="uid://c7hv1rtmoyv6s" path="res://Art/just floor stuff/new/costume4 (1).svg" id="20_pcucl"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_jtc6d"]
@@ -66,15 +65,31 @@ shader_parameter/strength = 0.50000002375
 [node name="TitleScreen" type="Node2D" unique_id=26283912]
 script = ExtResource("1_twnyg")
 
-[node name="Parallax2D" type="Parallax2D" parent="." unique_id=472327225]
-scroll_scale = Vector2(0.785, 0.785)
-repeat_size = Vector2(10080, 0)
-repeat_times = 658
+[node name="Image" type="Sprite2D" parent="." unique_id=735020322]
+position = Vector2(980, 529)
+scale = Vector2(1.5722222, 1.309804)
+texture = ExtResource("2_ne8fx")
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=570897269]
-position = Vector2(1085.9999, 768.99994)
-scale = Vector2(7, 7)
-texture = ExtResource("1_klylv")
+[node name="GPUParticles2D" type="CPUParticles2D" parent="." unique_id=934198605]
+position = Vector2(984.7167, -889.5177)
+scale = Vector2(1.5722222, 1.309804)
+amount = 70
+texture = ExtResource("3_1sbh8")
+lifetime = 9.0
+randomness = 0.49
+fixed_fps = 60
+draw_order = 1
+emission_shape = 3
+emission_rect_extents = Vector2(3400, 1)
+gravity = Vector2(0, 93)
+angular_velocity_min = -100.0
+angular_velocity_max = 100.0
+orbit_velocity_min = -0.1
+orbit_velocity_max = 0.1
+angle_min = -720.0
+angle_max = 720.0
+hue_variation_min = -1.0
+hue_variation_max = 1.0
 
 [node name="Plants Back" type="Marker2D" parent="." unique_id=1730793203]
 position = Vector2(1044, -23.999985)
@@ -118,35 +133,11 @@ texture_hover = ExtResource("12_sjffk")
 position = Vector2(1044, -23.999985)
 rotation = 0.5235988
 
-[node name="Plant" type="Sprite2D" parent="Plants Front" unique_id=2141099030]
-material = SubResource("ShaderMaterial_4ko3s")
-position = Vector2(-1185.26, 1970.0693)
-rotation = -0.5235988
-texture = ExtResource("14_h6bk8")
-
-[node name="Plant2" type="Sprite2D" parent="Plants Front" unique_id=717791540]
-material = SubResource("ShaderMaterial_4ko3s")
-position = Vector2(-701.26, 1966.0693)
-rotation = -0.5235988
-texture = ExtResource("5_hgo8u")
-
-[node name="Plant3" type="Sprite2D" parent="Plants Front" unique_id=999306798]
-material = SubResource("ShaderMaterial_4ko3s")
-position = Vector2(-544.76, 1964.5693)
-rotation = -0.5235988
-texture = ExtResource("15_wp86v")
-
 [node name="Plant12" type="Sprite2D" parent="Plants Front" unique_id=1054597560]
 material = SubResource("ShaderMaterial_4ko3s")
 position = Vector2(752.7473, 411.79663)
 rotation = -0.5235988
 texture = ExtResource("15_wp86v")
-
-[node name="Plant4" type="Sprite2D" parent="Plants Front" unique_id=762978892]
-material = SubResource("ShaderMaterial_4ko3s")
-position = Vector2(-199.26001, 2101.0693)
-rotation = -0.5235988
-texture = ExtResource("16_wqg3q")
 
 [node name="Plant13" type="Sprite2D" parent="Plants Front" unique_id=576636737]
 material = SubResource("ShaderMaterial_4ko3s")
@@ -202,23 +193,11 @@ position = Vector2(995.4787, 410.2197)
 rotation = -0.5235988
 texture = ExtResource("16_wqg3q")
 
-[node name="Plant5" type="Sprite2D" parent="Plants Front" unique_id=1077815469]
-material = SubResource("ShaderMaterial_4ko3s")
-position = Vector2(91.73999, 1973.0693)
-rotation = -0.5235988
-texture = ExtResource("17_e3ik3")
-
 [node name="Plant22" type="Sprite2D" parent="Plants Front" unique_id=872436837]
 material = SubResource("ShaderMaterial_4ko3s")
 position = Vector2(550.0255, 512.67236)
 rotation = -0.5235988
 texture = ExtResource("17_e3ik3")
-
-[node name="Plant8" type="Sprite2D" parent="Plants Front" unique_id=621088776]
-material = SubResource("ShaderMaterial_4ko3s")
-position = Vector2(411.11682, 1908.0752)
-rotation = -0.5235988
-texture = ExtResource("18_h5cty")
 
 [node name="Plant11" type="Sprite2D" parent="Plants Front" unique_id=498431577]
 material = SubResource("ShaderMaterial_4ko3s")
@@ -226,31 +205,11 @@ position = Vector2(249.52438, 716.18896)
 rotation = -0.5235988
 texture = ExtResource("18_h5cty")
 
-[node name="Plant9" type="Sprite2D" parent="Plants Front" unique_id=847716369]
-material = SubResource("ShaderMaterial_4ko3s")
-position = Vector2(732.7186, 1847.106)
-rotation = -0.5235988
-texture = ExtResource("19_wsud6")
-
 [node name="Plant10" type="Sprite2D" parent="Plants Front" unique_id=355028003]
 material = SubResource("ShaderMaterial_4ko3s")
 position = Vector2(-159.58635, 1013.58826)
 rotation = -0.5235988
 texture = ExtResource("19_wsud6")
-
-[node name="Plant6" type="Sprite2D" parent="Plants Front" unique_id=2071848407]
-material = SubResource("ShaderMaterial_4ko3s")
-position = Vector2(-983.26, 2058.0693)
-rotation = -0.5235988
-scale = Vector2(0.4105712, 0.4105712)
-texture = ExtResource("4_v1jwd")
-
-[node name="Plant7" type="Sprite2D" parent="Plants Front" unique_id=1787453245]
-material = SubResource("ShaderMaterial_4ko3s")
-position = Vector2(-884.26, 2050.069)
-rotation = -0.5235988
-scale = Vector2(0.48782563, 0.48782563)
-texture = ExtResource("20_gf25o")
 
 [node name="Costume1(2)2" type="Sprite2D" parent="Plants Front" unique_id=1661061253]
 material = SubResource("ShaderMaterial_5sgjo")
