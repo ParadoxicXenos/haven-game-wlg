@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c3mj13bkyyfrk"]
 
 [ext_resource type="Script" uid="uid://ctpmdytt5ed5h" path="res://Scripts/levels.gd" id="1_lgosu"]
-[ext_resource type="PackedScene" uid="uid://dayqktqvpgg2n" path="res://Scenes/level_3.tscn" id="2_mhlpv"]
+[ext_resource type="PackedScene" uid="uid://6giv7denuhj6" path="res://Scenes/finito.tscn" id="2_7k4fu"]
 [ext_resource type="PackedScene" uid="uid://b0edelq78t3rx" path="res://Scenes/player.tscn" id="2_onqnr"]
 [ext_resource type="PackedScene" uid="uid://d3ps0vqgnkl1n" path="res://Scenes/finish.tscn" id="2_styii"]
 [ext_resource type="Texture2D" uid="uid://c3x55tyxxtaev" path="res://Art/imgonline-com-ua-TextureSeamless-ZHG3H7SLvNrhF.png" id="4_4jqg0"]
@@ -60,7 +60,7 @@ point_count = 8
 
 [node name="Levels" type="Node2D" unique_id=1159028874]
 script = ExtResource("1_lgosu")
-nextLevel = ExtResource("2_mhlpv")
+nextLevel = ExtResource("2_7k4fu")
 respawn = Vector2(930, 603)
 
 [node name="ShaderTest MOVE BACK TO FRONT" parent="." unique_id=259047168 instance=ExtResource("5_onqnr")]

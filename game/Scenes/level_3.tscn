@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ctpmdytt5ed5h" path="res://Scripts/levels.gd" id="1_7ds5r"]
 [ext_resource type="PackedScene" uid="uid://ds0qq0c38lkx8" path="res://Scenes/Shader_Test.tscn" id="1_fmu3g"]
-[ext_resource type="PackedScene" uid="uid://6giv7denuhj6" path="res://Scenes/finito.tscn" id="2_qf6rc"]
+[ext_resource type="PackedScene" uid="uid://b2c5qqcpt6vw1" path="res://Scenes/levels.tscn" id="2_s8di1"]
 [ext_resource type="PackedScene" uid="uid://b0edelq78t3rx" path="res://Scenes/player.tscn" id="3_liaj6"]
 [ext_resource type="Texture2D" uid="uid://c3x55tyxxtaev" path="res://Art/imgonline-com-ua-TextureSeamless-ZHG3H7SLvNrhF.png" id="3_tt48c"]
 [ext_resource type="PackedScene" uid="uid://d1j1yh1ocrmyj" path="res://Scenes/log.tscn" id="7_ghrvs"]
@@ -33,6 +33,10 @@
 [ext_resource type="PackedScene" uid="uid://cq80u1f0xb0km" path="res://Scenes/ded.tscn" id="19_ds67j"]
 [ext_resource type="Texture2D" uid="uid://bj8omu0etfu6l" path="res://Art/just floor stuff/new/costume7 (2).svg" id="24_nrv0r"]
 [ext_resource type="Texture2D" uid="uid://dm4sff47ja0ut" path="res://Art/backdrop3 (1).svg" id="32_3sjjq"]
+[ext_resource type="Texture2D" uid="uid://fum0aslfa70s" path="res://Art/controller/xbox/A.svg" id="34_f8et3"]
+[ext_resource type="Texture2D" uid="uid://ylf0rhm21vas" path="res://Art/controller/playstation/Cross.svg" id="35_acpig"]
+[ext_resource type="Texture2D" uid="uid://b7uphhxs6s5a1" path="res://Art/controller/xbox/LT.svg" id="36_s8di1"]
+[ext_resource type="Texture2D" uid="uid://cx5d5mehh2yl0" path="res://Art/controller/playstation/L2.svg" id="37_2yced"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_fkybt"]
 shader = ExtResource("13_fxnjf")
@@ -117,7 +121,7 @@ point_count = 7
 
 [node name="Level3" type="Node2D" unique_id=1279187376]
 script = ExtResource("1_7ds5r")
-nextLevel = ExtResource("2_qf6rc")
+nextLevel = ExtResource("2_s8di1")
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=783642040]
 scroll_scale = Vector2(0.785, 0.785)
@@ -2642,5 +2646,55 @@ texture = ExtResource("11_xjeco")
 [node name="Costume6(3)2" type="Sprite2D" parent="." unique_id=1710399395]
 position = Vector2(3123, 984)
 texture = ExtResource("10_fxnjf")
+
+[node name="Label" type="Label" parent="." unique_id=1201136308]
+offset_left = -460.0
+offset_top = -183.0
+offset_right = 215.0
+offset_bottom = 15.0
+theme_override_font_sizes/font_size = 46
+text = "Welcome to Daven's Haven
+Use WASD or left stick to walk!
+Use Space, x or x to jump "
+
+[node name="Sprite2D" type="Sprite2D" parent="Label" unique_id=2102156577]
+position = Vector2(260, 170)
+scale = Vector2(0.32983202, 0.32983202)
+texture = ExtResource("34_f8et3")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Label" unique_id=817780229]
+position = Vector2(359.89914, 170.81749)
+scale = Vector2(0.75194937, 0.7519495)
+texture = ExtResource("35_acpig")
+
+[node name="Label2" type="Label" parent="." unique_id=1764062057]
+offset_left = 2729.0
+offset_top = -138.0
+offset_right = 4188.0
+offset_bottom = 127.0
+theme_override_font_sizes/font_size = 46
+text = "This is a big one, no?
+To pass this, you need to sling.
+To sling, click and drag with your mouse.
+On controller: hold down L or L then use left stick while holding it."
+
+[node name="Sprite2D" type="Sprite2D" parent="Label2" unique_id=1180273048]
+position = Vector2(578, 233)
+scale = Vector2(0.38541666, 0.38541666)
+texture = ExtResource("36_s8di1")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Label2" unique_id=49101]
+position = Vector2(676.00006, 231)
+scale = Vector2(0.54053575, 0.5405357)
+texture = ExtResource("37_2yced")
+
+[node name="Label3" type="Label" parent="." unique_id=57663433]
+offset_left = 5926.0005
+offset_top = 273.0
+offset_right = 6682.0005
+offset_bottom = 318.0
+scale = Vector2(0.6852109, 1.1143618)
+theme_override_font_sizes/font_size = 32
+text = "This is a log. I highly recommend you sling into it!"
 
 [connection signal="new_level" from="Finish" to="." method="_on_finish_new_level"]
