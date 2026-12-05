@@ -8,6 +8,9 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("a") || Input.is_action_just_pressed("click"):
-		get_tree().change_scene_to_file("res://Scenes/level_3.tscn")
-	
+	pass#if Input.is_action_just_pressed("a"):
+		#get_tree().change_scene_to_file("res://Scenes/levels_3.tscn")
+
+func _on_start_button_pressed() -> void:
+	print("DAIUSHDSADIUSAHIUDHSIUAHIUDHSAIUHDIUSHAIUDHIUSAH")
+	get_tree().change_scene_to_file("res://Scenes/levels_3.tscn")
