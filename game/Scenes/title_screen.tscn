@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dq6j5or54jh4m" path="res://Scripts/title_screen.gd" id="1_twnyg"]
 [ext_resource type="Texture2D" uid="uid://c3x55tyxxtaev" path="res://Art/imgonline-com-ua-TextureSeamless-ZHG3H7SLvNrhF.png" id="2_ne8fx"]
+[ext_resource type="Texture2D" uid="uid://dm4sff47ja0ut" path="res://Art/backdrop3 (1).svg" id="3_1sbh8"]
 [ext_resource type="Shader" uid="uid://d0kcuni0a7l6j" path="res://Shaders/plant_test.gdshader" id="3_sjffk"]
 [ext_resource type="PackedScene" uid="uid://ck78qorhe885u" path="res://Scenes/daven_menu.tscn" id="4_twnyg"]
 [ext_resource type="Texture2D" uid="uid://ub1gyrgktgqo" path="res://Art/plants & deco/RedMushroom1 (1).svg" id="4_v1jwd"]
@@ -68,6 +69,27 @@ script = ExtResource("1_twnyg")
 position = Vector2(980, 529)
 scale = Vector2(1.5722222, 1.309804)
 texture = ExtResource("2_ne8fx")
+
+[node name="GPUParticles2D" type="CPUParticles2D" parent="." unique_id=934198605]
+position = Vector2(984.7167, -889.5177)
+scale = Vector2(1.5722222, 1.309804)
+amount = 70
+texture = ExtResource("3_1sbh8")
+lifetime = 9.0
+randomness = 0.49
+fixed_fps = 60
+draw_order = 1
+emission_shape = 3
+emission_rect_extents = Vector2(3400, 1)
+gravity = Vector2(0, 93)
+angular_velocity_min = -100.0
+angular_velocity_max = 100.0
+orbit_velocity_min = -0.1
+orbit_velocity_max = 0.1
+angle_min = -720.0
+angle_max = 720.0
+hue_variation_min = -1.0
+hue_variation_max = 1.0
 
 [node name="Plants Back" type="Marker2D" parent="." unique_id=1730793203]
 position = Vector2(1044, -23.999985)
