@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://b2c5qqcpt6vw1"]
 
 [ext_resource type="PackedScene" uid="uid://ds0qq0c38lkx8" path="res://Scenes/Shader_Test.tscn" id="1_3akqy"]
-[ext_resource type="Texture2D" uid="uid://dl7iogfl1gib0" path="res://Art/image.png" id="1_jk88k"]
 [ext_resource type="Script" uid="uid://ctpmdytt5ed5h" path="res://Scripts/levels.gd" id="1_p1uqq"]
 [ext_resource type="PackedScene" uid="uid://b0edelq78t3rx" path="res://Scenes/player.tscn" id="1_yh33m"]
 [ext_resource type="PackedScene" uid="uid://c3mj13bkyyfrk" path="res://Scenes/level2.tscn" id="2_j0k6p"]
 [ext_resource type="PackedScene" uid="uid://c5ir2p247yl0x" path="res://Scenes/platform.tscn" id="2_xgx5e"]
+[ext_resource type="Texture2D" uid="uid://c3x55tyxxtaev" path="res://Art/imgonline-com-ua-TextureSeamless-ZHG3H7SLvNrhF.png" id="3_e1hhb"]
 [ext_resource type="PackedScene" uid="uid://d3ps0vqgnkl1n" path="res://Scenes/finish.tscn" id="3_uusmb"]
 [ext_resource type="PackedScene" uid="uid://cq80u1f0xb0km" path="res://Scenes/ded.tscn" id="4_3akqy"]
 [ext_resource type="Shader" uid="uid://d0kcuni0a7l6j" path="res://Shaders/plant_test.gdshader" id="5_gtydc"]
@@ -51,15 +51,16 @@ script = ExtResource("1_p1uqq")
 nextLevel = ExtResource("2_j0k6p")
 respawn = Vector2(963, 539)
 
-[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1792178268]
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=165476335]
 scroll_scale = Vector2(0.785, 0.785)
-repeat_size = Vector2(10080, 0)
+scroll_offset = Vector2(-144, -472)
+repeat_size = Vector2(9709, 0)
 repeat_times = 658
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=296677835]
-position = Vector2(1085.9998, 769)
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1917403246]
+position = Vector2(1085.9999, 768.99994)
 scale = Vector2(7, 7)
-texture = ExtResource("1_jk88k")
+texture = ExtResource("3_e1hhb")
 
 [node name="Plants Back" type="Marker2D" parent="." unique_id=494930621]
 

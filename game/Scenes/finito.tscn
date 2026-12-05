@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://6giv7denuhj6"]
 
 [ext_resource type="Script" uid="uid://binmtyp4pa10c" path="res://Scripts/finito.gd" id="1_5yebs"]
-[ext_resource type="Texture2D" uid="uid://dl7iogfl1gib0" path="res://Art/image.png" id="1_61x37"]
+[ext_resource type="Texture2D" uid="uid://c3x55tyxxtaev" path="res://Art/imgonline-com-ua-TextureSeamless-ZHG3H7SLvNrhF.png" id="2_kslup"]
 [ext_resource type="Texture2D" uid="uid://cjvp7wdxsvf41" path="res://Art/New Button1.svg" id="4_6j0bj"]
 [ext_resource type="Shader" uid="uid://d0kcuni0a7l6j" path="res://Shaders/plant_test.gdshader" id="5_cr6xp"]
 [ext_resource type="Texture2D" uid="uid://c8a0wqyw575sb" path="res://Art/New Button2.svg" id="5_ytl2y"]
@@ -60,7 +60,7 @@ script = ExtResource("1_5yebs")
 [node name="Image" type="Sprite2D" parent="." unique_id=2001591085]
 position = Vector2(980, 529)
 scale = Vector2(1.5722222, 1.309804)
-texture = ExtResource("1_61x37")
+texture = ExtResource("2_kslup")
 
 [node name="Restart Button" type="TextureButton" parent="." unique_id=585957372]
 offset_left = 79.0

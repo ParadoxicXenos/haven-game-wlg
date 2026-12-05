@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://ctpmdytt5ed5h" path="res://Scripts/levels.gd" id="1_7ds5r"]
 [ext_resource type="PackedScene" uid="uid://ds0qq0c38lkx8" path="res://Scenes/Shader_Test.tscn" id="1_fmu3g"]
-[ext_resource type="Texture2D" uid="uid://dl7iogfl1gib0" path="res://Art/image.png" id="2_7ds5r"]
 [ext_resource type="PackedScene" uid="uid://6giv7denuhj6" path="res://Scenes/finito.tscn" id="2_qf6rc"]
 [ext_resource type="PackedScene" uid="uid://b0edelq78t3rx" path="res://Scenes/player.tscn" id="3_liaj6"]
+[ext_resource type="Texture2D" uid="uid://c3x55tyxxtaev" path="res://Art/imgonline-com-ua-TextureSeamless-ZHG3H7SLvNrhF.png" id="3_tt48c"]
 [ext_resource type="PackedScene" uid="uid://d1j1yh1ocrmyj" path="res://Scenes/log.tscn" id="7_ghrvs"]
 [ext_resource type="Texture2D" uid="uid://bryahpe0raxoi" path="res://Art/plants & deco/costume1 (2).svg" id="8_hed5s"]
 [ext_resource type="Texture2D" uid="uid://dkl33dumjoi2r" path="res://Art/plants & deco/Grass1 (3).svg" id="9_hed5s"]
@@ -121,13 +121,13 @@ nextLevel = ExtResource("2_qf6rc")
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=783642040]
 scroll_scale = Vector2(0.785, 0.785)
 scroll_offset = Vector2(-144, -472)
-repeat_size = Vector2(10080, 0)
+repeat_size = Vector2(9709, 0)
 repeat_times = 658
 
 [node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1087875622]
 position = Vector2(1085.9999, 768.99994)
 scale = Vector2(7, 7)
-texture = ExtResource("2_7ds5r")
+texture = ExtResource("3_tt48c")
 
 [node name="PlantsBack" type="Marker2D" parent="." unique_id=1087757159]
 position = Vector2(-88, 271)
