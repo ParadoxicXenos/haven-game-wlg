@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://bj48ob8lq6roq" path="res://Art/backdrop7 (1).svg" id="2_6bua8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ls21c"]
-size = Vector2(234, 350.00085)
+size = Vector2(222, 233.33392)
 
 [node name="Ded_floor" type="Node2D" unique_id=988121489]
 
@@ -12,7 +12,7 @@ size = Vector2(234, 350.00085)
 script = ExtResource("1_6bua8")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=370467710]
-position = Vector2(-3, -1.9999981)
+position = Vector2(1, 3)
 scale = Vector2(1, 0.23999941)
 shape = SubResource("RectangleShape2D_ls21c")
 

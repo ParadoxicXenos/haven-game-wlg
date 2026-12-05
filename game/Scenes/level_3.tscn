@@ -290,7 +290,7 @@ scale = Vector2(4, 4)
 polygon = PackedVector2Array(629.25, -62.25, 629.25, 131.25, 1452, 131.25, 1445.25, -298.25, 1261.75, -295, 1254.25, -264.75, 1231, -260.25, 1202.75, -226, 1052, -219.5, 1055.25, -72)
 
 [node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="LevelHitbox" unique_id=711187751]
-polygon = PackedVector2Array(8963, -3865, 11390, -3946, 10647, -2880, 10334, -167, 10244, 26, 10209, 225, 10051, 230, 9975, 42, 9874, -147, 9734, -2361)
+polygon = PackedVector2Array(8963, -3865, 11390, -3946, 10647, -2880, 10386.564, -622.6113, 10102, -486, 10354.455, -344.29773, 10334, -167, 10244, 26, 10209, 225, 10051, 230, 9975, 42, 9874, -147, 9861.764, -340.51135, 10079, -482, 9846.359, -584.12024, 9734, -2361)
 
 [node name="log" parent="." unique_id=1891971805 instance=ExtResource("7_ghrvs")]
 position = Vector2(6288, 419.00006)
@@ -964,6 +964,10 @@ rotation = -0.2617994
 position = Vector2(4050, 831.99994)
 rotation = 0.2617994
 
+[node name="Ded127" parent="Ded Stuff" unique_id=1521350700 instance=ExtResource("19_ds67j")]
+position = Vector2(3991.9998, 755.99994)
+rotation = 0.7853982
+
 [node name="Ded121" parent="Ded Stuff" unique_id=1683183217 instance=ExtResource("19_ds67j")]
 position = Vector2(4157, 933.99994)
 rotation = 0.2617994
@@ -1025,12 +1029,28 @@ position = Vector2(3821, 811)
 rotation = 4.712389
 
 [node name="Ded97" parent="Ded Stuff" unique_id=1699378732 instance=ExtResource("19_ds67j")]
-position = Vector2(3809, 437)
+position = Vector2(3807, 375)
 rotation = 4.712389
+
+[node name="Ded123" parent="Ded Stuff" unique_id=2019971447 instance=ExtResource("19_ds67j")]
+position = Vector2(3772, 519)
+rotation = 4.9741883
+
+[node name="Ded124" parent="Ded Stuff" unique_id=1144188106 instance=ExtResource("19_ds67j")]
+position = Vector2(3854.0002, 529)
+rotation = 4.4505897
+
+[node name="Ded125" parent="Ded Stuff" unique_id=2101512257 instance=ExtResource("19_ds67j")]
+position = Vector2(3765.0002, 796)
+rotation = 4.4505897
 
 [node name="Ded98" parent="Ded Stuff" unique_id=1307825230 instance=ExtResource("19_ds67j")]
 position = Vector2(3721, 723.0001)
 rotation = 4.9741883
+
+[node name="Ded126" parent="Ded Stuff" unique_id=2066170174 instance=ExtResource("19_ds67j")]
+position = Vector2(3629.0005, 771.9999)
+rotation = 5.759587
 
 [node name="Ded99" parent="Ded Stuff" unique_id=1528964073 instance=ExtResource("19_ds67j")]
 position = Vector2(3923.9998, 746.00006)
