@@ -152,6 +152,8 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 	if area.is_in_group("watuh"):
 		print("IN WATUH")
 		inWater = true
+		$AudioStreamPlayer.stream = load("res://Audio/flutie8211-jumping-into-swimming-pool-438546.mp3")
+		$AudioStreamPlayer.play(0.92)		
 		velocity.y *= 0.4
 
 
