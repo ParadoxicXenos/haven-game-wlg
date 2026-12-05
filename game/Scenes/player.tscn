@@ -10,6 +10,8 @@
 radius = 74.0
 height = 188.0
 
+[sub_resource type="AudioStreamMP3" id="AudioStreamMP3_g4v7s"]
+
 [node name="Player" type="Node2D" unique_id=591414065 groups=["player"]]
 script = ExtResource("1_f1ek2")
 
@@ -73,6 +75,9 @@ shape = SubResource("CapsuleShape2D_g4v7s")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D/Area2D" unique_id=988081335 groups=["player"]]
 shape = SubResource("CapsuleShape2D_g4v7s")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="CharacterBody2D" unique_id=1489611819]
+stream = SubResource("AudioStreamMP3_g4v7s")
 
 [connection signal="area_entered" from="CharacterBody2D/Area2D" to="CharacterBody2D" method="_on_area_2d_area_entered"]
 [connection signal="area_exited" from="CharacterBody2D/Area2D" to="CharacterBody2D" method="_on_area_2d_area_exited"]
