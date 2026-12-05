@@ -15,6 +15,8 @@
 [ext_resource type="Texture2D" uid="uid://d23yoy8udhg2a" path="res://Art/just floor stuff/new/shadow/costume8 (5).svg" id="11_k1y01"]
 [ext_resource type="Texture2D" uid="uid://cd0qt4sxmj2m4" path="res://Art/just floor stuff/new/shadow/costume11 (1).svg" id="11_vqgqr"]
 [ext_resource type="Texture2D" uid="uid://dfdna82tw6vqr" path="res://Art/just floor stuff/new/shadow/costume10 (1).svg" id="12_4blwa"]
+[ext_resource type="Texture2D" uid="uid://dm52qfhyucaj5" path="res://Art/New Button2 (1).svg" id="12_sjffk"]
+[ext_resource type="Texture2D" uid="uid://bx1nl8ksskx5b" path="res://Art/New Button5 (1).svg" id="12_v1jwd"]
 [ext_resource type="Texture2D" uid="uid://8q122ln37vwv" path="res://Art/just floor stuff/new/shadow/costume13 (1).svg" id="13_vqgqr"]
 [ext_resource type="Texture2D" uid="uid://dpxek0up50p0i" path="res://Art/just floor stuff/new/costume6 (3).svg" id="14_pcucl"]
 [ext_resource type="Texture2D" uid="uid://dvqwc3mm7852a" path="res://Art/just floor stuff/new/costume14 (3).svg" id="15_2txeq"]
@@ -28,7 +30,10 @@
 [ext_resource type="Texture2D" uid="uid://d3evcnrb7kng" path="res://Art/plants & deco/costume2 (8).svg" id="19_wsud6"]
 [ext_resource type="Texture2D" uid="uid://c7hv1rtmoyv6s" path="res://Art/just floor stuff/new/costume4 (1).svg" id="20_pcucl"]
 [ext_resource type="Texture2D" uid="uid://fum0aslfa70s" path="res://Art/controller/xbox/A.svg" id="28_1sbh8"]
+[ext_resource type="FontFile" uid="uid://f6pw8npo82jn" path="res://Art/just floor stuff/new/shadow/BigBubble-Regular.ttf" id="28_sjffk"]
 [ext_resource type="Texture2D" uid="uid://ylf0rhm21vas" path="res://Art/controller/playstation/Cross.svg" id="29_sjffk"]
+
+[sub_resource type="Theme" id="Theme_hgo8u"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_jtc6d"]
 shader = ExtResource("3_sjffk")
@@ -90,6 +95,17 @@ angle_min = -720.0
 angle_max = 720.0
 hue_variation_min = -1.0
 hue_variation_max = 1.0
+
+[node name="Restart Button" type="TextureButton" parent="." unique_id=2122833064]
+offset_left = 344.0
+offset_top = 588.0
+offset_right = 922.0
+offset_bottom = 837.0
+theme = SubResource("Theme_hgo8u")
+texture_normal = ExtResource("12_v1jwd")
+texture_pressed = ExtResource("12_v1jwd")
+texture_hover = ExtResource("12_sjffk")
+stretch_mode = 0
 
 [node name="Plants Back" type="Marker2D" parent="." unique_id=1730793203]
 position = Vector2(1044, -23.999985)
@@ -322,22 +338,22 @@ position = Vector2(1060, 10.000015)
 rotation = 0.5235988
 texture = ExtResource("17_1hrlb")
 
-[node name="Label" type="Label" parent="." unique_id=1875448804]
-offset_left = 1529.0
-offset_top = 839.0
-offset_right = 1724.0
-offset_bottom = 888.0
-scale = Vector2(1.4212844, 1.748758)
-theme_override_font_sizes/font_size = 16
-text = "Click, press x or x to start
-"
+[node name="Label" type="Label" parent="." unique_id=1461474579]
+modulate = Color(0.8156863, 0.5686275, 0.1882353, 1)
+offset_left = 304.0
+offset_top = 954.0
+offset_right = 1179.0
+offset_bottom = 1152.0
+theme_override_fonts/font = ExtResource("28_sjffk")
+theme_override_font_sizes/font_size = 46
+text = "Press - or - to start."
 
-[node name="Sprite2D" type="Sprite2D" parent="Label" unique_id=2093386722]
-position = Vector2(94.80078, 13.873444)
-scale = Vector2(0.12133948, 0.09861737)
+[node name="Sprite2D" type="Sprite2D" parent="Label" unique_id=1003004322]
+position = Vector2(175, 28)
+scale = Vector2(0.32983202, 0.32983202)
 texture = ExtResource("28_1sbh8")
 
-[node name="Sprite2D2" type="Sprite2D" parent="Label" unique_id=1808647799]
-position = Vector2(128.7998, 13.748896)
-scale = Vector2(0.2613191, 0.21238428)
+[node name="Sprite2D2" type="Sprite2D" parent="Label" unique_id=1078803268]
+position = Vector2(289, 26)
+scale = Vector2(0.75194937, 0.7519495)
 texture = ExtResource("29_sjffk")

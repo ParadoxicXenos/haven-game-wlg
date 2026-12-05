@@ -33,6 +33,7 @@
 [ext_resource type="PackedScene" uid="uid://cq80u1f0xb0km" path="res://Scenes/ded.tscn" id="19_ds67j"]
 [ext_resource type="Texture2D" uid="uid://bj8omu0etfu6l" path="res://Art/just floor stuff/new/costume7 (2).svg" id="24_nrv0r"]
 [ext_resource type="Texture2D" uid="uid://dm4sff47ja0ut" path="res://Art/backdrop3 (1).svg" id="32_3sjjq"]
+[ext_resource type="FontFile" uid="uid://f6pw8npo82jn" path="res://Art/just floor stuff/new/shadow/BigBubble-Regular.ttf" id="34_2yced"]
 [ext_resource type="Texture2D" uid="uid://fum0aslfa70s" path="res://Art/controller/xbox/A.svg" id="34_f8et3"]
 [ext_resource type="Texture2D" uid="uid://ylf0rhm21vas" path="res://Art/controller/playstation/Cross.svg" id="35_acpig"]
 [ext_resource type="Texture2D" uid="uid://b7uphhxs6s5a1" path="res://Art/controller/xbox/LT.svg" id="36_s8di1"]
@@ -2583,6 +2584,7 @@ position = Vector2(-144, -472)
 curve = SubResource("Curve2D_qf6rc")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=934215825]
+visible = false
 position = Vector2(7845.6133, 845.9537)
 progress = 8669.827
 rotates = false
@@ -2648,53 +2650,61 @@ position = Vector2(3123, 984)
 texture = ExtResource("10_fxnjf")
 
 [node name="Label" type="Label" parent="." unique_id=1201136308]
-offset_left = -460.0
-offset_top = -183.0
-offset_right = 215.0
-offset_bottom = 15.0
+modulate = Color(0.8156863, 0.5686275, 0.1882353, 1)
+offset_left = 261.0
+offset_top = -202.0
+offset_right = 1136.0
+offset_bottom = -4.0
+theme_override_fonts/font = ExtResource("34_2yced")
 theme_override_font_sizes/font_size = 46
 text = "Welcome to Daven's Haven
 Use WASD or left stick to walk!
-Use Space, x or x to jump "
+Use Space, - or - to jump "
 
 [node name="Sprite2D" type="Sprite2D" parent="Label" unique_id=2102156577]
-position = Vector2(260, 170)
+position = Vector2(300, 133)
 scale = Vector2(0.32983202, 0.32983202)
 texture = ExtResource("34_f8et3")
 
 [node name="Sprite2D2" type="Sprite2D" parent="Label" unique_id=817780229]
-position = Vector2(359.89914, 170.81749)
+position = Vector2(415, 133)
 scale = Vector2(0.75194937, 0.7519495)
 texture = ExtResource("35_acpig")
 
 [node name="Label2" type="Label" parent="." unique_id=1764062057]
-offset_left = 2729.0
-offset_top = -138.0
-offset_right = 4188.0
-offset_bottom = 127.0
+modulate = Color(0.8156863, 0.5686275, 0.1882353, 1)
+offset_left = 2508.0
+offset_top = -92.0
+offset_right = 4429.0
+offset_bottom = 175.0
+theme_override_fonts/font = ExtResource("34_2yced")
 theme_override_font_sizes/font_size = 46
 text = "This is a big one, no?
 To pass this, you need to sling.
 To sling, click and drag with your mouse.
-On controller: hold down L or L then use left stick while holding it."
+On controller: hold down - or - then 
+                       use right stick while holding it."
 
 [node name="Sprite2D" type="Sprite2D" parent="Label2" unique_id=1180273048]
-position = Vector2(578, 233)
+position = Vector2(750, 187)
 scale = Vector2(0.38541666, 0.38541666)
 texture = ExtResource("36_s8di1")
 
 [node name="Sprite2D2" type="Sprite2D" parent="Label2" unique_id=49101]
-position = Vector2(676.00006, 231)
+position = Vector2(863.00006, 189)
 scale = Vector2(0.54053575, 0.5405357)
 texture = ExtResource("37_2yced")
 
-[node name="Label3" type="Label" parent="." unique_id=57663433]
-offset_left = 5926.0005
-offset_top = 273.0
-offset_right = 6682.0005
-offset_bottom = 318.0
-scale = Vector2(0.6852109, 1.1143618)
-theme_override_font_sizes/font_size = 32
-text = "This is a log. I highly recommend you sling into it!"
+[node name="Label3" type="Label" parent="." unique_id=1132538998]
+modulate = Color(0.8156863, 0.5686275, 0.1882353, 1)
+offset_left = 5339.0
+offset_top = 118.0
+offset_right = 7260.0
+offset_bottom = 385.0
+theme_override_fonts/font = ExtResource("34_2yced")
+theme_override_font_sizes/font_size = 46
+text = "This is a log.
+I highly recommend you sling into it!"
+horizontal_alignment = 1
 
 [connection signal="new_level" from="Finish" to="." method="_on_finish_new_level"]
