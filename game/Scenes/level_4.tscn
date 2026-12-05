@@ -76,9 +76,6 @@ point_count = 12
 script = ExtResource("1_ywdb0")
 nextLevel = ExtResource("2_p7cwt")
 
-[node name="ShaderTest MOVE TO FRONT!" parent="." unique_id=259047168 instance=ExtResource("33_tiqg7")]
-position = Vector2(1601, 64)
-
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=783642040]
 scroll_scale = Vector2(0.785, 0.785)
 scroll_offset = Vector2(-144, -472)
@@ -1247,10 +1244,10 @@ color_ramp = SubResource("Gradient_ds67j")
 
 [node name="ColorRect2" type="ColorRect" parent="Water" unique_id=1729597167 groups=["watuh"]]
 material = SubResource("ShaderMaterial_sph7h")
-offset_left = 926.0
+offset_left = 884.9999
 offset_top = 438.0
-offset_right = 2847.248
-offset_bottom = 1528.5173
+offset_right = 2824.3027
+offset_bottom = 1551.8723
 scale = Vector2(3.2124949, 1.2703432)
 
 [node name="Area2D" type="Area2D" parent="Water/ColorRect2" unique_id=837209911 groups=["watuh"]]
@@ -3862,7 +3859,6 @@ rotates = false
 zoom = Vector2(0.6, 0.6)
 
 [node name="ColorRect" type="ColorRect" parent="Path2D/PathFollow2D/Camera2D" unique_id=200885095]
-visible = false
 offset_left = -1641.0
 offset_top = -904.0
 offset_right = 1644.0
@@ -3889,5 +3885,8 @@ angle_min = -720.0
 angle_max = 720.0
 hue_variation_min = -1.0
 hue_variation_max = 1.0
+
+[node name="ShaderTest" parent="." unique_id=259047168 instance=ExtResource("33_tiqg7")]
+position = Vector2(1601, 64)
 
 [connection signal="new_level" from="Finish" to="." method="_on_finish_new_level"]
