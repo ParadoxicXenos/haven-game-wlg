@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ctpmdytt5ed5h" path="res://Scripts/levels.gd" id="1_7ds5r"]
 [ext_resource type="PackedScene" uid="uid://ds0qq0c38lkx8" path="res://Scenes/Shader_Test.tscn" id="1_fmu3g"]
-[ext_resource type="PackedScene" uid="uid://6giv7denuhj6" path="res://Scenes/finito.tscn" id="2_qf6rc"]
+[ext_resource type="PackedScene" uid="uid://cei4co3lwtpva" path="res://Scenes/level_4.tscn" id="2_3sjjq"]
 [ext_resource type="PackedScene" uid="uid://b0edelq78t3rx" path="res://Scenes/player.tscn" id="3_liaj6"]
 [ext_resource type="Texture2D" uid="uid://c3x55tyxxtaev" path="res://Art/imgonline-com-ua-TextureSeamless-ZHG3H7SLvNrhF.png" id="3_tt48c"]
 [ext_resource type="PackedScene" uid="uid://d1j1yh1ocrmyj" path="res://Scenes/log.tscn" id="7_ghrvs"]
@@ -117,7 +117,7 @@ point_count = 7
 
 [node name="Level3" type="Node2D" unique_id=1279187376]
 script = ExtResource("1_7ds5r")
-nextLevel = ExtResource("2_qf6rc")
+nextLevel = ExtResource("2_3sjjq")
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=783642040]
 scroll_scale = Vector2(0.785, 0.785)
@@ -290,7 +290,7 @@ scale = Vector2(4, 4)
 polygon = PackedVector2Array(629.25, -62.25, 629.25, 131.25, 1452, 131.25, 1445.25, -298.25, 1261.75, -295, 1254.25, -264.75, 1231, -260.25, 1202.75, -226, 1052, -219.5, 1055.25, -72)
 
 [node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="LevelHitbox" unique_id=711187751]
-polygon = PackedVector2Array(8963, -3865, 11390, -3946, 10647, -2880, 10386.564, -622.6113, 10102, -486, 10354.455, -344.29773, 10334, -167, 10244, 26, 10209, 225, 10051, 230, 9975, 42, 9874, -147, 9861.764, -340.51135, 10079, -482, 9846.359, -584.12024, 9734, -2361)
+polygon = PackedVector2Array(8963, -3865, 11390, -3946, 10647, -2880, 10393, -764, 10383, -653, 10102, -486, 10372, -280, 10334, -167, 10244, 26, 10209, 225, 10051, 230, 9975, 42, 9874, -147, 9861.764, -340.51135, 10079, -482, 9846.359, -584.12024, 9734, -2361)
 
 [node name="log" parent="." unique_id=1891971805 instance=ExtResource("7_ghrvs")]
 position = Vector2(6288, 419.00006)
@@ -1504,6 +1504,7 @@ offset_top = -200.0
 offset_right = 3585.0
 offset_bottom = 279.0
 color = Color(0.46666667, 0.49803922, 0.0627451, 1)
+metadata/_edit_use_anchors_ = true
 
 [node name="ColorRect2" type="ColorRect" parent="Shadows/2" unique_id=280283027]
 offset_left = 3466.0
@@ -1511,6 +1512,7 @@ offset_top = 17.0
 offset_right = 4225.0
 offset_bottom = 345.0
 color = Color(0.46666667, 0.49803922, 0.0627451, 1)
+metadata/_edit_use_anchors_ = true
 
 [node name="Costume9(2)" type="Sprite2D" parent="Shadows/2" unique_id=970099032]
 position = Vector2(3454, 131)
@@ -1730,6 +1732,7 @@ offset_top = 23.0
 offset_right = 17395.0
 offset_bottom = 633.0
 color = Color(0.46666667, 0.49803922, 0.0627451, 1)
+metadata/_edit_use_anchors_ = true
 
 [node name="ColorRect2" type="ColorRect" parent="Shadows/5" unique_id=1606779908]
 offset_left = 16722.0
@@ -1737,6 +1740,7 @@ offset_top = -892.0
 offset_right = 17403.0
 offset_bottom = 633.0
 color = Color(0.46666667, 0.49803922, 0.0627451, 1)
+metadata/_edit_use_anchors_ = true
 
 [node name="ColorRect3" type="ColorRect" parent="Shadows/5" unique_id=341711686]
 offset_left = 16012.0
@@ -1744,6 +1748,7 @@ offset_top = -679.0
 offset_right = 17403.0
 offset_bottom = 633.0
 color = Color(0.46666667, 0.49803922, 0.0627451, 1)
+metadata/_edit_use_anchors_ = true
 
 [node name="Costume8(5)" type="Sprite2D" parent="Shadows/5" unique_id=2096886271]
 position = Vector2(14499, 170)
@@ -2572,7 +2577,33 @@ texture = ExtResource("12_j77fg")
 
 [node name="Bridge" type="Marker2D" parent="." unique_id=1095141669]
 position = Vector2(1506.0001, 383)
-rotation = 0.2617995
+
+[node name="Costume4(1)" type="Sprite2D" parent="Bridge" unique_id=916415207]
+position = Vector2(1852, 667.65015)
+rotation = -1.5707964
+texture = ExtResource("14_nbwsh")
+
+[node name="Costume5(5)" type="Sprite2D" parent="Bridge" unique_id=74660667]
+position = Vector2(2128, 771.65015)
+texture = ExtResource("13_ki8bc")
+
+[node name="Costume2(7)" type="Sprite2D" parent="Bridge" unique_id=974809740]
+position = Vector2(2433.0002, 777.6502)
+rotation = 3.1415927
+texture = ExtResource("11_xjeco")
+
+[node name="Costume6(3)" type="Sprite2D" parent="Bridge" unique_id=87306915]
+position = Vector2(2684, 765.65015)
+texture = ExtResource("10_fxnjf")
+
+[node name="Costume2(7)2" type="Sprite2D" parent="Bridge" unique_id=238045523]
+position = Vector2(2869, 699.65027)
+rotation = -0.5235988
+texture = ExtResource("11_xjeco")
+
+[node name="Costume6(3)2" type="Sprite2D" parent="Bridge" unique_id=1202317075]
+position = Vector2(1673, 601.65015)
+texture = ExtResource("10_fxnjf")
 
 [node name="Path2D" type="Path2D" parent="." unique_id=1972955]
 position = Vector2(-144, -472)
@@ -2592,6 +2623,7 @@ offset_top = -904.0
 offset_right = 1644.0
 offset_bottom = 935.0
 color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
 
 [node name="GPUParticles2D" type="CPUParticles2D" parent="Path2D/PathFollow2D/Camera2D" unique_id=1358430836]
 position = Vector2(3, -1083)
@@ -2615,32 +2647,5 @@ hue_variation_max = 1.0
 
 [node name="ShaderTest" parent="." unique_id=259047168 instance=ExtResource("1_fmu3g")]
 position = Vector2(1601, 64)
-
-[node name="Costume4(1)" type="Sprite2D" parent="." unique_id=763162566]
-position = Vector2(3302, 1050)
-rotation = -1.5707964
-texture = ExtResource("14_nbwsh")
-
-[node name="Costume5(5)" type="Sprite2D" parent="." unique_id=1672808948]
-position = Vector2(3578, 1154)
-texture = ExtResource("13_ki8bc")
-
-[node name="Costume2(7)" type="Sprite2D" parent="." unique_id=914930883]
-position = Vector2(3883, 1160)
-rotation = 3.1415927
-texture = ExtResource("11_xjeco")
-
-[node name="Costume6(3)" type="Sprite2D" parent="." unique_id=1865058358]
-position = Vector2(4134, 1148)
-texture = ExtResource("10_fxnjf")
-
-[node name="Costume2(7)2" type="Sprite2D" parent="." unique_id=191552269]
-position = Vector2(4319, 1082.0001)
-rotation = -0.5235988
-texture = ExtResource("11_xjeco")
-
-[node name="Costume6(3)2" type="Sprite2D" parent="." unique_id=1710399395]
-position = Vector2(3123, 984)
-texture = ExtResource("10_fxnjf")
 
 [connection signal="new_level" from="Finish" to="." method="_on_finish_new_level"]

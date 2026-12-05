@@ -20,7 +20,7 @@ void fragment() {
 	
 	vec4 bgTexture = textureLod(screen_texture, distortedUV, 0.0);
 	
-	bgTexture.rgb = mix(bgTexture.rgb, vec3(0.1, 0.4, 0.6), 0.8);
+	bgTexture.rgb = mix(bgTexture.rgb, vec3(0.1, 0.4, 0.6), 0.25);
 	bgTexture.g *= 1.0 + noise1.r / 3.0;
 	bgTexture.b *= 1.0 + noise1.r;
 	bgTexture.rgb = mix(bgTexture.rgb, vec3(0.0, 0.0, 0.0), 0.15);
