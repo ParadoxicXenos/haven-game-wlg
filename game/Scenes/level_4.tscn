@@ -14,10 +14,17 @@
 [ext_resource type="Texture2D" uid="uid://c0oyxptw7buov" path="res://Art/plants & deco/BrownMushroom1 (1).svg" id="13_yk8de"]
 [ext_resource type="Texture2D" uid="uid://d3evcnrb7kng" path="res://Art/plants & deco/costume2 (8).svg" id="14_gryke"]
 [ext_resource type="Texture2D" uid="uid://bl8u6n7rlks0" path="res://Art/plants & deco/BrownMushroom2 (1).svg" id="15_gxdfg"]
+[ext_resource type="Texture2D" uid="uid://ub1gyrgktgqo" path="res://Art/plants & deco/RedMushroom1 (1).svg" id="15_sph7h"]
 [ext_resource type="Texture2D" uid="uid://dv7voqtv1asea" path="res://Art/water stuff/Bubble1.svg" id="17_ktlxk"]
 [ext_resource type="Shader" uid="uid://b04cqkmbb53xs" path="res://Shaders/Water.gdshader" id="18_is8t2"]
 [ext_resource type="PackedScene" uid="uid://cq80u1f0xb0km" path="res://Scenes/ded.tscn" id="19_ghwuf"]
+[ext_resource type="Texture2D" uid="uid://d23yoy8udhg2a" path="res://Art/just floor stuff/new/shadow/costume8 (5).svg" id="20_gm7il"]
+[ext_resource type="Texture2D" uid="uid://coeof7irrxl5u" path="res://Art/just floor stuff/new/shadow/costume9 (2).svg" id="21_d8dyn"]
+[ext_resource type="Texture2D" uid="uid://cd0qt4sxmj2m4" path="res://Art/just floor stuff/new/shadow/costume11 (1).svg" id="22_o05k2"]
+[ext_resource type="Texture2D" uid="uid://dfdna82tw6vqr" path="res://Art/just floor stuff/new/shadow/costume10 (1).svg" id="23_stvfu"]
+[ext_resource type="Texture2D" uid="uid://8q122ln37vwv" path="res://Art/just floor stuff/new/shadow/costume13 (1).svg" id="24_xuddt"]
 [ext_resource type="Texture2D" uid="uid://qfjtqk2nrjl5" path="res://Art/plants & deco/costume21.svg" id="25_2a174"]
+[ext_resource type="Texture2D" uid="uid://cu25fkbyoroub" path="res://Art/just floor stuff/new/shadow/costume15 (1).svg" id="25_qfsro"]
 [ext_resource type="Texture2D" uid="uid://dpxek0up50p0i" path="res://Art/just floor stuff/new/costume6 (3).svg" id="26_espq1"]
 [ext_resource type="Texture2D" uid="uid://bwhl026lla8al" path="res://Art/plants & deco/costume14 (6).svg" id="26_sw1t4"]
 [ext_resource type="Texture2D" uid="uid://f1g7syy0wk8f" path="res://Art/just floor stuff/new/costume2 (7).svg" id="27_41wfy"]
@@ -28,57 +35,13 @@
 [ext_resource type="Texture2D" uid="uid://dm4sff47ja0ut" path="res://Art/backdrop3 (1).svg" id="32_d8r48"]
 [ext_resource type="PackedScene" uid="uid://ds0qq0c38lkx8" path="res://Scenes/Shader_Test.tscn" id="33_tiqg7"]
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_fkybt"]
-shader = ExtResource("4_beulo")
-shader_parameter/strength = 0.1430000067925
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_tt48c"]
-shader = ExtResource("4_beulo")
-shader_parameter/strength = 0.50400002394
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_f8et3"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nqprj"]
 shader = ExtResource("4_beulo")
 shader_parameter/strength = 0.8
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_jtc6d"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qh6br"]
 shader = ExtResource("4_beulo")
-shader_parameter/strength = 0.8
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_j77fg"]
-shader = ExtResource("4_beulo")
-shader_parameter/strength = 0.8030000381425
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_ki8bc"]
-shader = ExtResource("4_beulo")
-shader_parameter/strength = 0.5
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_yykrm"]
-shader = ExtResource("4_beulo")
-shader_parameter/strength = 0.4050000192375
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_2awvy"]
-shader = ExtResource("4_beulo")
-shader_parameter/strength = 0.8
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_nrv0r"]
-shader = ExtResource("4_beulo")
-shader_parameter/strength = 0.4710000223725
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_g6bfm"]
-shader = ExtResource("4_beulo")
-shader_parameter/strength = 0.8
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_ds67j"]
-shader = ExtResource("4_beulo")
-shader_parameter/strength = 0.4710000223725
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_rybab"]
-shader = ExtResource("4_beulo")
-shader_parameter/strength = 0.8
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_3sjjq"]
-shader = ExtResource("4_beulo")
-shader_parameter/strength = 0.37200001767
+shader_parameter/strength = 0.50000002375
 
 [sub_resource type="Gradient" id="Gradient_ds67j"]
 offsets = PackedFloat32Array(0, 0.14385965, 0.82807016, 1)
@@ -105,9 +68,9 @@ size = Vector2(1845.3337, 1052.8794)
 
 [sub_resource type="Curve2D" id="Curve2D_qf6rc"]
 _data = {
-"points": PackedVector2Array(1117.4382, 66.60228, -1117.4382, -66.60228, 16267, -156, 888.0304, -66.60228, -888.0304, 66.60228, 13992, 740, 761.7515, -13.449738, -761.7515, 13.449738, 10957, 534, 1233.9915, 1.4673157, -1233.9915, -1.4673157, 6519, 924, 539.5879, 11.11984, -539.5879, -11.11984, 3978, 644, 706.1098, 83.398796, -706.1098, -83.398796, 2344, 509, 0, 0, 0, 0, 151, 472)
+"points": PackedVector2Array(-11.225464, -16.796516, 11.225464, 16.796516, 11351, -122, 761.7515, -13.449738, -761.7515, 13.449738, 10721, -183, 477.87735, -119.46934, -477.87735, 119.46934, 10244, 1017, 294.07837, -22.974873, -294.07837, 22.974873, 9444, 980, 133.25426, 64.32964, -133.25426, -64.32964, 8966, 1021, 170.01405, 133.25426, -170.01405, -133.25426, 8502, 562, 628.27094, 22.23968, -628.27094, -22.23968, 7441, 378, 641.23975, 6.06229, -641.23975, -6.06229, 5827, 944, 434.68463, 363.92203, -434.68463, -363.92203, 4937, -29, 645.7318, -246.65826, -645.7318, 246.65826, 3354, -65, 468.5496, 128.88904, -468.5496, -128.88904, 1686, 379, 0, 0, 0, 0, 151, 472)
 }
-point_count = 7
+point_count = 12
 
 [node name="Level4" type="Node2D" unique_id=1279187376]
 script = ExtResource("1_ywdb0")
@@ -128,144 +91,52 @@ scale = Vector2(7, 7)
 texture = ExtResource("3_rprjf")
 
 [node name="PlantsBack" type="Marker2D" parent="." unique_id=1087757159]
-visible = false
 position = Vector2(-88, 271)
 
-[node name="Costume1(1)" type="Sprite2D" parent="PlantsBack" unique_id=1408575015]
-material = SubResource("ShaderMaterial_fkybt")
-position = Vector2(312, 36)
-texture = ExtResource("5_v6tvd")
-
-[node name="Costume1(1)3" type="Sprite2D" parent="PlantsBack" unique_id=998567948]
-material = SubResource("ShaderMaterial_fkybt")
-position = Vector2(2815, -47)
-texture = ExtResource("5_v6tvd")
-
-[node name="Costume1(1)2" type="Sprite2D" parent="PlantsBack" unique_id=844887094]
-material = SubResource("ShaderMaterial_fkybt")
-position = Vector2(-326, 2)
-rotation = 0.5235988
-texture = ExtResource("5_v6tvd")
-
-[node name="Costume1(2)" type="Sprite2D" parent="PlantsBack" unique_id=2117538781]
-material = SubResource("ShaderMaterial_tt48c")
-position = Vector2(15569, -608)
-texture = ExtResource("5_v6tvd")
-
-[node name="Costume1(2)2" type="Sprite2D" parent="PlantsBack" unique_id=1911916627]
-material = SubResource("ShaderMaterial_tt48c")
-position = Vector2(16407, -852)
-texture = ExtResource("5_v6tvd")
-
-[node name="Costume1(2)3" type="Sprite2D" parent="PlantsBack" unique_id=301208492]
-material = SubResource("ShaderMaterial_tt48c")
-position = Vector2(14681, 37)
-texture = ExtResource("5_v6tvd")
-
-[node name="Costume1(2)4" type="Sprite2D" parent="PlantsBack" unique_id=1619739778]
-material = SubResource("ShaderMaterial_tt48c")
-position = Vector2(10457.999, -848)
-rotation = -1.6135483
-texture = ExtResource("5_v6tvd")
-
-[node name="Costume1(2)5" type="Sprite2D" parent="PlantsBack" unique_id=1597054747]
-material = SubResource("ShaderMaterial_tt48c")
-position = Vector2(11173.001, 368.00024)
-rotation = -4.4505897
-texture = ExtResource("5_v6tvd")
-
-[node name="Grass1(3)" type="Sprite2D" parent="PlantsBack" unique_id=1753889521]
-material = SubResource("ShaderMaterial_f8et3")
-position = Vector2(2519, -144)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)2" type="Sprite2D" parent="PlantsBack" unique_id=361012092]
-material = SubResource("ShaderMaterial_f8et3")
-position = Vector2(2567, -144)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)3" type="Sprite2D" parent="PlantsBack" unique_id=1134729826]
-material = SubResource("ShaderMaterial_f8et3")
-position = Vector2(3288, 201)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)4" type="Sprite2D" parent="PlantsBack" unique_id=1385428803]
-material = SubResource("ShaderMaterial_f8et3")
-position = Vector2(4862, 232)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)5" type="Sprite2D" parent="PlantsBack" unique_id=913992249]
-material = SubResource("ShaderMaterial_f8et3")
-position = Vector2(4579, 227)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)6" type="Sprite2D" parent="PlantsBack" unique_id=265183843]
-material = SubResource("ShaderMaterial_f8et3")
-position = Vector2(5645, 221)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)9" type="Sprite2D" parent="PlantsBack" unique_id=1620905999]
-material = SubResource("ShaderMaterial_f8et3")
-position = Vector2(7217, 244)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)10" type="Sprite2D" parent="PlantsBack" unique_id=489644114]
-material = SubResource("ShaderMaterial_f8et3")
-position = Vector2(7217, 244)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)12" type="Sprite2D" parent="PlantsBack" unique_id=1009798923]
-material = SubResource("ShaderMaterial_f8et3")
-position = Vector2(7963, 214)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)13" type="Sprite2D" parent="PlantsBack" unique_id=1547003753]
-material = SubResource("ShaderMaterial_f8et3")
-position = Vector2(8044, 229)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)14" type="Sprite2D" parent="PlantsBack" unique_id=1987097463]
-material = SubResource("ShaderMaterial_f8et3")
-position = Vector2(7816, 245)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)11" type="Sprite2D" parent="PlantsBack" unique_id=493884267]
-material = SubResource("ShaderMaterial_f8et3")
-position = Vector2(6714, 247)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)7" type="Sprite2D" parent="PlantsBack" unique_id=1197885388]
-material = SubResource("ShaderMaterial_f8et3")
-position = Vector2(5523, 222)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)8" type="Sprite2D" parent="PlantsBack" unique_id=63430476]
-material = SubResource("ShaderMaterial_f8et3")
-position = Vector2(5523, 222)
-texture = ExtResource("6_454oc")
-
-[node name="Bush(1)" type="Sprite2D" parent="PlantsBack" unique_id=1287129067]
-material = SubResource("ShaderMaterial_jtc6d")
-position = Vector2(4994, 94)
+[node name="Bush(1)" type="Sprite2D" parent="PlantsBack" unique_id=1823807801]
+material = SubResource("ShaderMaterial_nqprj")
+position = Vector2(888, -131)
 texture = ExtResource("7_o37gb")
 
-[node name="Bush(1)2" type="Sprite2D" parent="PlantsBack" unique_id=2104593455]
-material = SubResource("ShaderMaterial_jtc6d")
-position = Vector2(7815, 97)
+[node name="Costume1(2)" type="Sprite2D" parent="PlantsBack" unique_id=709668967]
+material = SubResource("ShaderMaterial_nqprj")
+position = Vector2(2641.9998, -265.99988)
+rotation = -0.5235988
+texture = ExtResource("5_v6tvd")
+
+[node name="Bush(1)2" type="Sprite2D" parent="PlantsBack" unique_id=1898093229]
+material = SubResource("ShaderMaterial_nqprj")
+position = Vector2(10997, -941)
 texture = ExtResource("7_o37gb")
 
-[node name="Bush(1)3" type="Sprite2D" parent="PlantsBack" unique_id=541767524]
-material = SubResource("ShaderMaterial_jtc6d")
-position = Vector2(13698, 16)
-texture = ExtResource("7_o37gb")
+[node name="Costume1(2)2" type="Sprite2D" parent="PlantsBack" unique_id=344314154]
+material = SubResource("ShaderMaterial_nqprj")
+position = Vector2(10381, -1325.9998)
+rotation = 1.8325958
+texture = ExtResource("5_v6tvd")
 
-[node name="Bush(1)4" type="Sprite2D" parent="PlantsBack" unique_id=720012824]
-material = SubResource("ShaderMaterial_jtc6d")
-position = Vector2(15901, -912)
-texture = ExtResource("7_o37gb")
+[node name="Costume1(2)3" type="Sprite2D" parent="PlantsBack" unique_id=478873278]
+material = SubResource("ShaderMaterial_nqprj")
+position = Vector2(11995.999, -347)
+rotation = 1.3089969
+texture = ExtResource("5_v6tvd")
+
+[node name="Costume1(2)4" type="Sprite2D" parent="PlantsBack" unique_id=1145307667]
+material = SubResource("ShaderMaterial_nqprj")
+position = Vector2(5271.001, -923.99994)
+rotation = 3.6651917
+texture = ExtResource("5_v6tvd")
 
 [node name="Player" parent="." unique_id=591414065 instance=ExtResource("8_o8uvj")]
 script = null
+
+[node name="Bean" type="Sprite2D" parent="." unique_id=1530398126]
+position = Vector2(591, -1624)
+texture = ExtResource("25_2a174")
+
+[node name="Buku" type="Sprite2D" parent="." unique_id=171930313]
+position = Vector2(463, -1598)
+texture = ExtResource("26_sw1t4")
 
 [node name="LevelHitbox" type="StaticBody2D" parent="." unique_id=1536150338]
 position = Vector2(697, 527)
@@ -282,280 +153,136 @@ polygon = PackedVector2Array(4439, 1012, 6402, 976, 6622, 732, 6824, 982, 7687, 
 position = Vector2(11208, -590)
 
 [node name="PlantsFront" type="Marker2D" parent="." unique_id=1297239268]
-visible = false
 position = Vector2(-88, 271)
 
 [node name="Plant5" type="Sprite2D" parent="PlantsFront" unique_id=1659291484]
-material = SubResource("ShaderMaterial_j77fg")
-position = Vector2(-75, 132)
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(-75, -4)
 texture = ExtResource("6_454oc")
 
 [node name="Plant9" type="Sprite2D" parent="PlantsFront" unique_id=83156593]
-material = SubResource("ShaderMaterial_ki8bc")
-position = Vector2(611, -109)
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(612, -124)
 texture = ExtResource("11_61pco")
 
-[node name="Plant18" type="Sprite2D" parent="PlantsFront" unique_id=1465827997]
-material = SubResource("ShaderMaterial_ki8bc")
-position = Vector2(3117, 70)
+[node name="Plant(5)" type="Sprite2D" parent="PlantsFront" unique_id=2144078719]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(523, -1954)
 texture = ExtResource("11_61pco")
 
-[node name="Plant13" type="Sprite2D" parent="PlantsFront" unique_id=1049865025]
-material = SubResource("ShaderMaterial_ki8bc")
-position = Vector2(5257, 76)
+[node name="Plant(5)2" type="Sprite2D" parent="PlantsFront" unique_id=2117549272]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(729, -1982)
 texture = ExtResource("11_61pco")
 
-[node name="Plant14" type="Sprite2D" parent="PlantsFront" unique_id=1301269499]
-material = SubResource("ShaderMaterial_ki8bc")
-position = Vector2(5818, 103)
+[node name="Costume2(8)" type="Sprite2D" parent="PlantsFront" unique_id=2038314160]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(133, -1825)
+texture = ExtResource("14_gryke")
+
+[node name="Grass1(3)" type="Sprite2D" parent="PlantsFront" unique_id=1337326283]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(157, -1757)
+texture = ExtResource("6_454oc")
+
+[node name="Grass1(3)2" type="Sprite2D" parent="PlantsFront" unique_id=512653401]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(108, -1735)
+texture = ExtResource("6_454oc")
+
+[node name="Grass1(3)3" type="Sprite2D" parent="PlantsFront" unique_id=2005299179]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(71, -1716)
+texture = ExtResource("6_454oc")
+
+[node name="Grass1(3)4" type="Sprite2D" parent="PlantsFront" unique_id=466006551]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(207, -1764)
+texture = ExtResource("6_454oc")
+
+[node name="RedMushroom1(1)" type="Sprite2D" parent="PlantsFront" unique_id=72954288]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(1605.75, -51.75)
+scale = Vector2(0.44516972, 0.44516972)
+texture = ExtResource("15_sph7h")
+
+[node name="BrownMushroom2(1)" type="Sprite2D" parent="PlantsFront" unique_id=1665567095]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(1168.25, -180.25)
+scale = Vector2(0.46344647, 0.46344647)
+texture = ExtResource("15_gxdfg")
+
+[node name="RedMushroom2(1)" type="Sprite2D" parent="PlantsFront" unique_id=1772450262]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(2549.7502, -108.75)
+scale = Vector2(0.34073108, 0.34073108)
+texture = ExtResource("12_rgg5m")
+
+[node name="BrownMushroom1(1)" type="Sprite2D" parent="PlantsFront" unique_id=53707417]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(3278.251, -390.25)
+scale = Vector2(0.5365535, 0.5365535)
+texture = ExtResource("13_yk8de")
+
+[node name="Plant(5)3" type="Sprite2D" parent="PlantsFront" unique_id=2041056719]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(3720, -989)
 texture = ExtResource("11_61pco")
 
-[node name="Plant15" type="Sprite2D" parent="PlantsFront" unique_id=1992816556]
-material = SubResource("ShaderMaterial_ki8bc")
-position = Vector2(4749, 113)
+[node name="Costume2(8)2" type="Sprite2D" parent="PlantsFront" unique_id=146924553]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(4475, -955)
+texture = ExtResource("14_gryke")
+
+[node name="Plant(5)4" type="Sprite2D" parent="PlantsFront" unique_id=1028616297]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(4015, -971)
 texture = ExtResource("11_61pco")
 
-[node name="Plant17" type="Sprite2D" parent="PlantsFront" unique_id=1951168136]
-material = SubResource("ShaderMaterial_ki8bc")
-position = Vector2(7442, 97)
+[node name="Plant(5)5" type="Sprite2D" parent="PlantsFront" unique_id=651543086]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(3052, -462)
 texture = ExtResource("11_61pco")
 
-[node name="Plant19" type="Sprite2D" parent="PlantsFront" unique_id=406166068]
-material = SubResource("ShaderMaterial_ki8bc")
-position = Vector2(6257, 115)
+[node name="Costume2(8)3" type="Sprite2D" parent="PlantsFront" unique_id=466671618]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(1824, -103)
+texture = ExtResource("14_gryke")
+
+[node name="Plant(5)6" type="Sprite2D" parent="PlantsFront" unique_id=323553466]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(5097, 453)
 texture = ExtResource("11_61pco")
 
-[node name="Plant10" type="Sprite2D" parent="PlantsFront" unique_id=1772429802]
-material = SubResource("ShaderMaterial_ki8bc")
-position = Vector2(1044, 38.99994)
+[node name="Plant(5)7" type="Sprite2D" parent="PlantsFront" unique_id=1534598979]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(5587, 463)
+texture = ExtResource("11_61pco")
+
+[node name="Plant(5)8" type="Sprite2D" parent="PlantsFront" unique_id=666927618]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(5326, 444)
+texture = ExtResource("11_61pco")
+
+[node name="Plant(5)9" type="Sprite2D" parent="PlantsFront" unique_id=128610130]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(9685, 483)
+texture = ExtResource("11_61pco")
+
+[node name="Plant(5)10" type="Sprite2D" parent="PlantsFront" unique_id=1125902054]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(10430.001, 250)
 rotation = -0.5235988
 texture = ExtResource("11_61pco")
 
-[node name="Plant11" type="Sprite2D" parent="PlantsFront" unique_id=1728316817]
-material = SubResource("ShaderMaterial_yykrm")
-position = Vector2(6291, 17.999996)
-scale = Vector2(0.35879302, 0.35879302)
-texture = ExtResource("12_rgg5m")
+[node name="Plant(5)11" type="Sprite2D" parent="PlantsFront" unique_id=1939620563]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(11568, -918)
+texture = ExtResource("11_61pco")
 
-[node name="Plant" type="Sprite2D" parent="PlantsFront" unique_id=994934590]
-material = SubResource("ShaderMaterial_2awvy")
-position = Vector2(6114, 192.00003)
-scale = Vector2(0.48782563, 0.48782563)
-texture = ExtResource("13_yk8de")
-
-[node name="Plant12" type="Sprite2D" parent="PlantsFront" unique_id=273339661]
-material = SubResource("ShaderMaterial_yykrm")
-position = Vector2(6623.0005, -13.999989)
-scale = Vector2(0.48782563, 0.48782563)
-texture = ExtResource("12_rgg5m")
-
-[node name="Costume2(8)" type="Sprite2D" parent="PlantsFront" unique_id=1315097574]
-material = SubResource("ShaderMaterial_nrv0r")
-position = Vector2(2370, -244)
-texture = ExtResource("14_gryke")
-
-[node name="Plant2" type="Sprite2D" parent="PlantsFront" unique_id=703480563]
-material = SubResource("ShaderMaterial_g6bfm")
-position = Vector2(6607, 189.00029)
-rotation = 0.2617994
-scale = Vector2(0.49492723, 0.49492723)
-texture = ExtResource("15_gxdfg")
-
-[node name="Plant3" type="Sprite2D" parent="PlantsFront" unique_id=366519556]
-material = SubResource("ShaderMaterial_g6bfm")
-position = Vector2(11192, -397.99982)
-rotation = 0.2617994
-scale = Vector2(0.49492723, 0.49492723)
-texture = ExtResource("15_gxdfg")
-
-[node name="Costume2(8)2" type="Sprite2D" parent="PlantsFront" unique_id=1191609269]
-material = SubResource("ShaderMaterial_ds67j")
-position = Vector2(14865, 46)
-texture = ExtResource("14_gryke")
-
-[node name="Grass1(3)" type="Sprite2D" parent="PlantsFront" unique_id=183115564]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14527, 145)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)2" type="Sprite2D" parent="PlantsFront" unique_id=1869130389]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14487, 145)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)3" type="Sprite2D" parent="PlantsFront" unique_id=912980796]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14463, 145)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)5" type="Sprite2D" parent="PlantsFront" unique_id=1580040872]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14383, 153)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)6" type="Sprite2D" parent="PlantsFront" unique_id=785674649]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14342, 153)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)7" type="Sprite2D" parent="PlantsFront" unique_id=1896081007]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14294, 145)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)38" type="Sprite2D" parent="PlantsFront" unique_id=1761343903]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14046, 161)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)39" type="Sprite2D" parent="PlantsFront" unique_id=2044869211]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14022, 161)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)40" type="Sprite2D" parent="PlantsFront" unique_id=451449159]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(13822, 145)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)41" type="Sprite2D" parent="PlantsFront" unique_id=860337622]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(13942, 169)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)42" type="Sprite2D" parent="PlantsFront" unique_id=6161758]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14102, 153)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)43" type="Sprite2D" parent="PlantsFront" unique_id=764263451]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(13558, 145)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)9" type="Sprite2D" parent="PlantsFront" unique_id=1218587699]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14214, 145)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)10" type="Sprite2D" parent="PlantsFront" unique_id=1367025294]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14198, 145)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)11" type="Sprite2D" parent="PlantsFront" unique_id=1447391917]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14165, 153)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)12" type="Sprite2D" parent="PlantsFront" unique_id=947101636]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14317, 153)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)13" type="Sprite2D" parent="PlantsFront" unique_id=832433478]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14357, 153)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)15" type="Sprite2D" parent="PlantsFront" unique_id=168134940]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(16206, -782)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)17" type="Sprite2D" parent="PlantsFront" unique_id=645016344]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(16166, -774)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)21" type="Sprite2D" parent="PlantsFront" unique_id=2005278564]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(16123, -773)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)22" type="Sprite2D" parent="PlantsFront" unique_id=1129699660]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(16235, -765)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)23" type="Sprite2D" parent="PlantsFront" unique_id=1435726750]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(16283, -757)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)14" type="Sprite2D" parent="PlantsFront" unique_id=196987465]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14269, 137)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)16" type="Sprite2D" parent="PlantsFront" unique_id=378456253]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14557, 145)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)18" type="Sprite2D" parent="PlantsFront" unique_id=1406231123]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14605, 153)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)19" type="Sprite2D" parent="PlantsFront" unique_id=969334689]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14621, 145)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)20" type="Sprite2D" parent="PlantsFront" unique_id=1467119742]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14653, 153)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)24" type="Sprite2D" parent="PlantsFront" unique_id=25589332]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14752, 154)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)25" type="Sprite2D" parent="PlantsFront" unique_id=1205891377]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14760, 146)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)27" type="Sprite2D" parent="PlantsFront" unique_id=1584251653]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14801, 146)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)28" type="Sprite2D" parent="PlantsFront" unique_id=1262686556]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14825, 154)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)29" type="Sprite2D" parent="PlantsFront" unique_id=1732882714]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14849, 154)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)33" type="Sprite2D" parent="PlantsFront" unique_id=238796643]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14909, 138)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)34" type="Sprite2D" parent="PlantsFront" unique_id=12617096]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14957, 138)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)36" type="Sprite2D" parent="PlantsFront" unique_id=579762302]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14989, 130)
-texture = ExtResource("6_454oc")
-
-[node name="Grass1(3)37" type="Sprite2D" parent="PlantsFront" unique_id=1876517935]
-material = SubResource("ShaderMaterial_rybab")
-position = Vector2(14989, 130)
-texture = ExtResource("6_454oc")
-
-[node name="Costume2(8)3" type="Sprite2D" parent="PlantsFront" unique_id=873950525]
-material = SubResource("ShaderMaterial_3sjjq")
-position = Vector2(7139, 135)
+[node name="Costume2(8)4" type="Sprite2D" parent="PlantsFront" unique_id=441925333]
+material = SubResource("ShaderMaterial_qh6br")
+position = Vector2(11422, -880)
 texture = ExtResource("14_gryke")
 
 [node name="Ded Stuff" type="Marker2D" parent="." unique_id=323986881]
@@ -1621,6 +1348,13 @@ offset_bottom = 3348.9885
 rotation = -0.21320127
 color = Color(0.46666667, 0.49803922, 0.0627451, 1)
 
+[node name="ColorRect16" type="ColorRect" parent="Shadows/1" unique_id=21404970]
+offset_left = 11628.0
+offset_top = -917.0
+offset_right = 12634.364
+offset_bottom = 3158.231
+color = Color(0.46666667, 0.49803922, 0.0627451, 1)
+
 [node name="ColorRect14" type="ColorRect" parent="Shadows/1" unique_id=784590268]
 offset_left = 11572.0
 offset_top = -699.0001
@@ -1651,6 +1385,594 @@ offset_right = 8242.0
 offset_bottom = 1798.0913
 rotation = 1.5707964
 color = Color(0.46666667, 0.49803922, 0.0627451, 1)
+
+[node name="Costume8(5)" type="Sprite2D" parent="Shadows/1" unique_id=825546048]
+position = Vector2(441, 55)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume11(1)" type="Sprite2D" parent="Shadows/1" unique_id=2051870263]
+position = Vector2(801, 34)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)" type="Sprite2D" parent="Shadows/1" unique_id=1129192855]
+position = Vector2(1081, 42)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume15(1)" type="Sprite2D" parent="Shadows/1" unique_id=1234544766]
+position = Vector2(1377, 21)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume11(1)2" type="Sprite2D" parent="Shadows/1" unique_id=1447783754]
+position = Vector2(1756, 31)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume8(5)2" type="Sprite2D" parent="Shadows/1" unique_id=334563853]
+position = Vector2(2062, 55)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume11(1)3" type="Sprite2D" parent="Shadows/1" unique_id=1832247647]
+position = Vector2(2256, -96)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume8(5)3" type="Sprite2D" parent="Shadows/1" unique_id=1726629359]
+position = Vector2(2573, 47)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume9(2)" type="Sprite2D" parent="Shadows/1" unique_id=1115763776]
+position = Vector2(2840, 26)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume15(1)2" type="Sprite2D" parent="Shadows/1" unique_id=1031199742]
+position = Vector2(3167, 37)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume9(2)2" type="Sprite2D" parent="Shadows/1" unique_id=421719022]
+position = Vector2(3527, -41)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume8(5)4" type="Sprite2D" parent="Shadows/1" unique_id=1578094405]
+position = Vector2(3802, -166)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume8(5)5" type="Sprite2D" parent="Shadows/1" unique_id=1480114563]
+position = Vector2(457, 239)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume11(1)4" type="Sprite2D" parent="Shadows/1" unique_id=258012227]
+position = Vector2(817, 218)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)2" type="Sprite2D" parent="Shadows/1" unique_id=1123609700]
+position = Vector2(1097, 226)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume15(1)3" type="Sprite2D" parent="Shadows/1" unique_id=90966149]
+position = Vector2(1393, 205)
+rotation = 3.1415927
+texture = ExtResource("25_qfsro")
+
+[node name="Costume11(1)5" type="Sprite2D" parent="Shadows/1" unique_id=1154817479]
+position = Vector2(1772, 215)
+rotation = -2.8797934
+texture = ExtResource("22_o05k2")
+
+[node name="Costume8(5)6" type="Sprite2D" parent="Shadows/1" unique_id=1438148701]
+position = Vector2(2078, 239)
+rotation = 2.8797934
+texture = ExtResource("20_gm7il")
+
+[node name="Costume11(1)6" type="Sprite2D" parent="Shadows/1" unique_id=1151717381]
+position = Vector2(2318, 144)
+rotation = 1.5707964
+texture = ExtResource("22_o05k2")
+
+[node name="Costume8(5)7" type="Sprite2D" parent="Shadows/1" unique_id=2133554753]
+position = Vector2(2589, 231)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume9(2)3" type="Sprite2D" parent="Shadows/1" unique_id=964066770]
+position = Vector2(2856, 210)
+rotation = -1.5707964
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume15(1)4" type="Sprite2D" parent="Shadows/1" unique_id=1275853809]
+position = Vector2(3183, 221)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume9(2)4" type="Sprite2D" parent="Shadows/1" unique_id=1865053914]
+position = Vector2(3543, 143)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume8(5)8" type="Sprite2D" parent="Shadows/1" unique_id=1334594493]
+position = Vector2(3818, 18)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume10(1)3" type="Sprite2D" parent="Shadows/1" unique_id=362655725]
+position = Vector2(1184, 431)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)5" type="Sprite2D" parent="Shadows/1" unique_id=213284810]
+position = Vector2(819, 417)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume8(5)9" type="Sprite2D" parent="Shadows/1" unique_id=655553549]
+position = Vector2(1475, 439)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume13(1)" type="Sprite2D" parent="Shadows/1" unique_id=1375757010]
+position = Vector2(1812, 591)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)7" type="Sprite2D" parent="Shadows/1" unique_id=1231659768]
+position = Vector2(1829, 431)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)2" type="Sprite2D" parent="Shadows/1" unique_id=65422729]
+position = Vector2(2209, 445)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume9(2)6" type="Sprite2D" parent="Shadows/1" unique_id=1623359308]
+position = Vector2(2254, 693)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume11(1)8" type="Sprite2D" parent="Shadows/1" unique_id=1771719511]
+position = Vector2(2582, 448)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)7" type="Sprite2D" parent="Shadows/1" unique_id=1779931932]
+position = Vector2(2488, 702)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume10(1)4" type="Sprite2D" parent="Shadows/1" unique_id=1938683026]
+position = Vector2(2902, 428)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume8(5)10" type="Sprite2D" parent="Shadows/1" unique_id=390697270]
+position = Vector2(2791, 736)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume10(1)5" type="Sprite2D" parent="Shadows/1" unique_id=1030559495]
+position = Vector2(3107, 825)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)9" type="Sprite2D" parent="Shadows/1" unique_id=1929596908]
+position = Vector2(3393, 870)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume15(1)5" type="Sprite2D" parent="Shadows/1" unique_id=2026268737]
+position = Vector2(3085, 596)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume10(1)6" type="Sprite2D" parent="Shadows/1" unique_id=1628064051]
+position = Vector2(2614, 599)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)3" type="Sprite2D" parent="Shadows/1" unique_id=198864953]
+position = Vector2(3162, 402)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume15(1)6" type="Sprite2D" parent="Shadows/1" unique_id=1976726696]
+position = Vector2(3872, 1021)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume13(1)4" type="Sprite2D" parent="Shadows/1" unique_id=488092752]
+position = Vector2(3707, 827)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)7" type="Sprite2D" parent="Shadows/1" unique_id=1781139112]
+position = Vector2(3424, 665)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume10(1)8" type="Sprite2D" parent="Shadows/1" unique_id=286628896]
+position = Vector2(3707, 613)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)8" type="Sprite2D" parent="Shadows/1" unique_id=1734956545]
+position = Vector2(3404, 439)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume15(1)7" type="Sprite2D" parent="Shadows/1" unique_id=372345900]
+position = Vector2(3784, 428)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume9(2)9" type="Sprite2D" parent="Shadows/1" unique_id=812971118]
+position = Vector2(3768, 161)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume10(1)9" type="Sprite2D" parent="Shadows/1" unique_id=909142292]
+position = Vector2(4011, -275)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)10" type="Sprite2D" parent="Shadows/1" unique_id=374038335]
+position = Vector2(4295, -270)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)10" type="Sprite2D" parent="Shadows/1" unique_id=735099981]
+position = Vector2(4646, -406)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume15(1)8" type="Sprite2D" parent="Shadows/1" unique_id=669740187]
+position = Vector2(4808, -827)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume15(1)9" type="Sprite2D" parent="Shadows/1" unique_id=389656022]
+position = Vector2(5288, -815)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume13(1)5" type="Sprite2D" parent="Shadows/1" unique_id=1629607044]
+position = Vector2(4733, -629)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)11" type="Sprite2D" parent="Shadows/1" unique_id=641105365]
+position = Vector2(5021, -633)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume8(5)11" type="Sprite2D" parent="Shadows/1" unique_id=1038505405]
+position = Vector2(5310, -639)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume13(1)6" type="Sprite2D" parent="Shadows/1" unique_id=1906214240]
+position = Vector2(5228, -422)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)12" type="Sprite2D" parent="Shadows/1" unique_id=2142639118]
+position = Vector2(4899, -438)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)11" type="Sprite2D" parent="Shadows/1" unique_id=1141265607]
+position = Vector2(4676, -177)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume15(1)10" type="Sprite2D" parent="Shadows/1" unique_id=560413246]
+position = Vector2(5053, -225)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume10(1)13" type="Sprite2D" parent="Shadows/1" unique_id=38403284]
+position = Vector2(4096, -64)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)7" type="Sprite2D" parent="Shadows/1" unique_id=461906872]
+position = Vector2(4426, -45)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume15(1)11" type="Sprite2D" parent="Shadows/1" unique_id=1852731495]
+position = Vector2(4112, 162)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume11(1)12" type="Sprite2D" parent="Shadows/1" unique_id=66053509]
+position = Vector2(4479, 203)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)10" type="Sprite2D" parent="Shadows/1" unique_id=332992620]
+position = Vector2(4752, 65)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume11(1)13" type="Sprite2D" parent="Shadows/1" unique_id=1138654252]
+position = Vector2(5104, 15)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)8" type="Sprite2D" parent="Shadows/1" unique_id=365537494]
+position = Vector2(5166, 238)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)14" type="Sprite2D" parent="Shadows/1" unique_id=2045995754]
+position = Vector2(4865, 319)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)9" type="Sprite2D" parent="Shadows/1" unique_id=1964816160]
+position = Vector2(4121, 344)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)15" type="Sprite2D" parent="Shadows/1" unique_id=928100548]
+position = Vector2(4052, 661)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)11" type="Sprite2D" parent="Shadows/1" unique_id=977835603]
+position = Vector2(4443, 441)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume13(1)10" type="Sprite2D" parent="Shadows/1" unique_id=2105228283]
+position = Vector2(5324, 459)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)11" type="Sprite2D" parent="Shadows/1" unique_id=1816953668]
+position = Vector2(4963, 520)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)14" type="Sprite2D" parent="Shadows/1" unique_id=1161512143]
+position = Vector2(5587, 643)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)12" type="Sprite2D" parent="Shadows/1" unique_id=310272185]
+position = Vector2(5299, 679)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)15" type="Sprite2D" parent="Shadows/1" unique_id=857326691]
+position = Vector2(5886, 679)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)12" type="Sprite2D" parent="Shadows/1" unique_id=210545956]
+position = Vector2(6192, 679)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume8(5)12" type="Sprite2D" parent="Shadows/1" unique_id=570172691]
+position = Vector2(6553, 685)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume11(1)16" type="Sprite2D" parent="Shadows/1" unique_id=50006400]
+position = Vector2(6981, 673)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume8(5)13" type="Sprite2D" parent="Shadows/1" unique_id=308287987]
+position = Vector2(7397, 673)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume10(1)16" type="Sprite2D" parent="Shadows/1" unique_id=1640405597]
+position = Vector2(5653.999, 878.9994)
+rotation = 2.8797934
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)13" type="Sprite2D" parent="Shadows/1" unique_id=1020920501]
+position = Vector2(5960.001, 878.9989)
+rotation = 2.8797934
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume8(5)14" type="Sprite2D" parent="Shadows/1" unique_id=1761401374]
+position = Vector2(6321.0015, 884.9994)
+rotation = 2.8797934
+texture = ExtResource("20_gm7il")
+
+[node name="Costume11(1)17" type="Sprite2D" parent="Shadows/1" unique_id=849986647]
+position = Vector2(6748.9995, 873.00037)
+rotation = 2.8797934
+texture = ExtResource("22_o05k2")
+
+[node name="Costume8(5)15" type="Sprite2D" parent="Shadows/1" unique_id=631702680]
+position = Vector2(7164.9995, 872.9994)
+rotation = 2.8797934
+texture = ExtResource("20_gm7il")
+
+[node name="Costume10(1)17" type="Sprite2D" parent="Shadows/1" unique_id=649291787]
+position = Vector2(6167.943, 1035.8478)
+rotation = -2.3561945
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)14" type="Sprite2D" parent="Shadows/1" unique_id=1520333728]
+position = Vector2(6473.943, 1035.8478)
+rotation = -2.3561945
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume8(5)16" type="Sprite2D" parent="Shadows/1" unique_id=495863388]
+position = Vector2(6834.943, 1041.8478)
+rotation = -2.3561945
+texture = ExtResource("20_gm7il")
+
+[node name="Costume11(1)18" type="Sprite2D" parent="Shadows/1" unique_id=1977787270]
+position = Vector2(7262.943, 1029.8478)
+rotation = -2.3561945
+texture = ExtResource("22_o05k2")
+
+[node name="Costume8(5)17" type="Sprite2D" parent="Shadows/1" unique_id=703605721]
+position = Vector2(7678.943, 1029.8478)
+rotation = -2.3561945
+texture = ExtResource("20_gm7il")
+
+[node name="Costume10(1)18" type="Sprite2D" parent="Shadows/1" unique_id=669172312]
+position = Vector2(5935.9424, 1235.8473)
+rotation = 0.5235988
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)15" type="Sprite2D" parent="Shadows/1" unique_id=1782672902]
+position = Vector2(6241.9443, 1235.8468)
+rotation = 0.5235988
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume8(5)18" type="Sprite2D" parent="Shadows/1" unique_id=725620641]
+position = Vector2(6602.944, 1241.8473)
+rotation = 0.5235988
+texture = ExtResource("20_gm7il")
+
+[node name="Costume11(1)19" type="Sprite2D" parent="Shadows/1" unique_id=1333478063]
+position = Vector2(7030.942, 1229.8483)
+rotation = 0.5235988
+texture = ExtResource("22_o05k2")
+
+[node name="Costume8(5)19" type="Sprite2D" parent="Shadows/1" unique_id=1715800554]
+position = Vector2(7446.942, 1229.847)
+rotation = 0.5235988
+texture = ExtResource("20_gm7il")
+
+[node name="Costume11(1)20" type="Sprite2D" parent="Shadows/1" unique_id=125027910]
+position = Vector2(4716, 639)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)19" type="Sprite2D" parent="Shadows/1" unique_id=365725196]
+position = Vector2(5013, 810)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)21" type="Sprite2D" parent="Shadows/1" unique_id=1778878793]
+position = Vector2(5347, 931)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)16" type="Sprite2D" parent="Shadows/1" unique_id=1479302599]
+position = Vector2(4391, 772)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume13(1)13" type="Sprite2D" parent="Shadows/1" unique_id=1518640591]
+position = Vector2(4186, 910)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)20" type="Sprite2D" parent="Shadows/1" unique_id=949450887]
+position = Vector2(4370, 1111)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)17" type="Sprite2D" parent="Shadows/1" unique_id=8215119]
+position = Vector2(4691, 885)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume11(1)22" type="Sprite2D" parent="Shadows/1" unique_id=1705446882]
+position = Vector2(4971, 1061)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)21" type="Sprite2D" parent="Shadows/1" unique_id=449382531]
+position = Vector2(5731, 1111)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)14" type="Sprite2D" parent="Shadows/1" unique_id=226974809]
+position = Vector2(5368, 1265)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)23" type="Sprite2D" parent="Shadows/1" unique_id=39262969]
+position = Vector2(4679, 1228)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)22" type="Sprite2D" parent="Shadows/1" unique_id=731118962]
+position = Vector2(8030, -91)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)24" type="Sprite2D" parent="Shadows/1" unique_id=230582123]
+position = Vector2(8246, -77)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)15" type="Sprite2D" parent="Shadows/1" unique_id=989288255]
+position = Vector2(7966, 169)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume15(1)12" type="Sprite2D" parent="Shadows/1" unique_id=1225531239]
+position = Vector2(8732, -32)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume11(1)25" type="Sprite2D" parent="Shadows/1" unique_id=1729031744]
+position = Vector2(8311, 131)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)23" type="Sprite2D" parent="Shadows/1" unique_id=2075729906]
+position = Vector2(8594, 144)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume10(1)24" type="Sprite2D" parent="Shadows/1" unique_id=1261362392]
+position = Vector2(8863, 172)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)26" type="Sprite2D" parent="Shadows/1" unique_id=2145503729]
+position = Vector2(7941, 395)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume8(5)20" type="Sprite2D" parent="Shadows/1" unique_id=1912832789]
+position = Vector2(7696, 564)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume10(1)25" type="Sprite2D" parent="Shadows/1" unique_id=769625728]
+position = Vector2(8220, 307)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)16" type="Sprite2D" parent="Shadows/1" unique_id=491335650]
+position = Vector2(8499, 348)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)27" type="Sprite2D" parent="Shadows/1" unique_id=2125954786]
+position = Vector2(8835, 392)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)28" type="Sprite2D" parent="Shadows/1" unique_id=697037486]
+position = Vector2(8038, 627)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)29" type="Sprite2D" parent="Shadows/1" unique_id=1278138821]
+position = Vector2(7674, 810)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume15(1)13" type="Sprite2D" parent="Shadows/1" unique_id=715923332]
+position = Vector2(8025, 869)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume11(1)30" type="Sprite2D" parent="Shadows/1" unique_id=576724132]
+position = Vector2(8359, 564)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)26" type="Sprite2D" parent="Shadows/1" unique_id=290644652]
+position = Vector2(9123, 497)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)18" type="Sprite2D" parent="Shadows/1" unique_id=520544207]
+position = Vector2(8889, 643)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume11(1)31" type="Sprite2D" parent="Shadows/1" unique_id=832279498]
+position = Vector2(9182, 743)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)27" type="Sprite2D" parent="Shadows/1" unique_id=205452578]
+position = Vector2(9575, 664)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume10(1)28" type="Sprite2D" parent="Shadows/1" unique_id=1093731007]
+position = Vector2(9474, 843)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)32" type="Sprite2D" parent="Shadows/1" unique_id=1126278387]
+position = Vector2(11136, 681)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)33" type="Sprite2D" parent="Shadows/1" unique_id=54406265]
+position = Vector2(10339, 916)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)34" type="Sprite2D" parent="Shadows/1" unique_id=779544997]
+position = Vector2(9975, 1099)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume15(1)14" type="Sprite2D" parent="Shadows/1" unique_id=739332587]
+position = Vector2(10326, 1158)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume11(1)35" type="Sprite2D" parent="Shadows/1" unique_id=1685820802]
+position = Vector2(10660, 853)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)38" type="Sprite2D" parent="Shadows/1" unique_id=554936219]
+position = Vector2(10766, 636)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)29" type="Sprite2D" parent="Shadows/1" unique_id=879451099]
+position = Vector2(11424, 786)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)19" type="Sprite2D" parent="Shadows/1" unique_id=1932881889]
+position = Vector2(11190, 932)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume11(1)36" type="Sprite2D" parent="Shadows/1" unique_id=2013522549]
+position = Vector2(11483, 1032)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)30" type="Sprite2D" parent="Shadows/1" unique_id=1611144449]
+position = Vector2(11876, 953)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume10(1)31" type="Sprite2D" parent="Shadows/1" unique_id=416754097]
+position = Vector2(11775, 1132)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume10(1)32" type="Sprite2D" parent="Shadows/1" unique_id=1816174248]
+position = Vector2(9838, 686)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)20" type="Sprite2D" parent="Shadows/1" unique_id=976876585]
+position = Vector2(10113, 720)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume13(1)17" type="Sprite2D" parent="Shadows/1" unique_id=919751567]
+position = Vector2(9770, 908)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)37" type="Sprite2D" parent="Shadows/1" unique_id=210357944]
+position = Vector2(10457, 659)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)21" type="Sprite2D" parent="Shadows/1" unique_id=452440964]
+position = Vector2(10981, 908)
+texture = ExtResource("21_d8dyn")
 
 [node name="2" type="Marker2D" parent="Shadows" unique_id=1839245872]
 
@@ -1722,7 +2044,7 @@ color = Color(0.46666667, 0.49803922, 0.0627451, 1)
 offset_left = 10851.0
 offset_top = -1251.0
 offset_right = 11464.902
-offset_bottom = -217.09229
+offset_bottom = -171.7041
 rotation = 1.5707964
 color = Color(0.46666667, 0.49803922, 0.0627451, 1)
 
@@ -1733,6 +2055,973 @@ offset_right = 11192.574
 offset_bottom = 463.422
 rotation = 2.3561945
 color = Color(0.46666667, 0.49803922, 0.0627451, 1)
+
+[node name="Costume10(1)" type="Sprite2D" parent="Shadows/2" unique_id=377507042]
+position = Vector2(11767.5, -677)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume8(5)" type="Sprite2D" parent="Shadows/2" unique_id=19762115]
+position = Vector2(11997.5, -764)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume13(1)" type="Sprite2D" parent="Shadows/2" unique_id=2041341925]
+position = Vector2(12323.5, -764)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)2" type="Sprite2D" parent="Shadows/2" unique_id=1388702178]
+position = Vector2(11643.5, -470)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)2" type="Sprite2D" parent="Shadows/2" unique_id=1051398580]
+position = Vector2(11946.5, -502)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)3" type="Sprite2D" parent="Shadows/2" unique_id=826067468]
+position = Vector2(12277.5, -530)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)" type="Sprite2D" parent="Shadows/2" unique_id=1109940484]
+position = Vector2(12479.5, -249)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)4" type="Sprite2D" parent="Shadows/2" unique_id=529768079]
+position = Vector2(11983.5, -281)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume10(1)5" type="Sprite2D" parent="Shadows/2" unique_id=1217638073]
+position = Vector2(11799.5, -227)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)" type="Sprite2D" parent="Shadows/2" unique_id=321558369]
+position = Vector2(11693.5, 54)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume8(5)2" type="Sprite2D" parent="Shadows/2" unique_id=274822697]
+position = Vector2(12033.5, -6)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume10(1)6" type="Sprite2D" parent="Shadows/2" unique_id=1658146983]
+position = Vector2(12194.5, -323)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume15(1)" type="Sprite2D" parent="Shadows/2" unique_id=64269736]
+position = Vector2(12401.5, -56)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume15(1)2" type="Sprite2D" parent="Shadows/2" unique_id=738772775]
+position = Vector2(12502.5, 136)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume11(1)2" type="Sprite2D" parent="Shadows/2" unique_id=1767163302]
+position = Vector2(11661.5, 339)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)3" type="Sprite2D" parent="Shadows/2" unique_id=1073909543]
+position = Vector2(11353.5, 467)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)2" type="Sprite2D" parent="Shadows/2" unique_id=293135071]
+position = Vector2(11574.5, 642)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume11(1)4" type="Sprite2D" parent="Shadows/2" unique_id=1351695044]
+position = Vector2(12024.5, 201)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)3" type="Sprite2D" parent="Shadows/2" unique_id=1405654022]
+position = Vector2(11909.5, 509)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume13(1)3" type="Sprite2D" parent="Shadows/2" unique_id=1639539499]
+position = Vector2(11817.5, 748)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)7" type="Sprite2D" parent="Shadows/2" unique_id=247077347]
+position = Vector2(12608.5, 329)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)4" type="Sprite2D" parent="Shadows/2" unique_id=1163354347]
+position = Vector2(12419.5, 343)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume13(1)4" type="Sprite2D" parent="Shadows/2" unique_id=908760209]
+position = Vector2(12727.5, 545)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)8" type="Sprite2D" parent="Shadows/2" unique_id=1839762213]
+position = Vector2(12424.5, 596)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)5" type="Sprite2D" parent="Shadows/2" unique_id=478218467]
+position = Vector2(12732.5, 821)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)9" type="Sprite2D" parent="Shadows/2" unique_id=377868934]
+position = Vector2(12488.5, 803)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume8(5)3" type="Sprite2D" parent="Shadows/2" unique_id=1265036540]
+position = Vector2(12153.5, 440)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume11(1)5" type="Sprite2D" parent="Shadows/2" unique_id=1900217200]
+position = Vector2(12153.5, 711)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume15(1)3" type="Sprite2D" parent="Shadows/2" unique_id=209599547]
+position = Vector2(12212.5, 977)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume9(2)5" type="Sprite2D" parent="Shadows/2" unique_id=1974868576]
+position = Vector2(1964.5, -2292)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume13(1)6" type="Sprite2D" parent="Shadows/2" unique_id=1274300201]
+position = Vector2(1753.5, -2007)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume8(5)4" type="Sprite2D" parent="Shadows/2" unique_id=1084000244]
+position = Vector2(2051.5, -1989)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume13(1)7" type="Sprite2D" parent="Shadows/2" unique_id=1839735797]
+position = Vector2(1123.5, -1667)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)6" type="Sprite2D" parent="Shadows/2" unique_id=623559944]
+position = Vector2(1380.5, -1547)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume8(5)5" type="Sprite2D" parent="Shadows/2" unique_id=216240123]
+position = Vector2(1468.5, -1791)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume11(1)7" type="Sprite2D" parent="Shadows/2" unique_id=1697333469]
+position = Vector2(1799.5, -1791)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume15(1)4" type="Sprite2D" parent="Shadows/2" unique_id=467444243]
+position = Vector2(1803.5, -1538)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume11(1)8" type="Sprite2D" parent="Shadows/2" unique_id=1170361563]
+position = Vector2(2240.5, -1603)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)10" type="Sprite2D" parent="Shadows/2" unique_id=1493068733]
+position = Vector2(2543.5, -1437)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)6" type="Sprite2D" parent="Shadows/2" unique_id=21591325]
+position = Vector2(2750.5, -1331)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume13(1)8" type="Sprite2D" parent="Shadows/2" unique_id=147152184]
+position = Vector2(3030.5, -1433)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)9" type="Sprite2D" parent="Shadows/2" unique_id=1504988279]
+position = Vector2(2704.5, -1630)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)9" type="Sprite2D" parent="Shadows/2" unique_id=947433049]
+position = Vector2(2162.5, -1809)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume15(1)5" type="Sprite2D" parent="Shadows/2" unique_id=1574797934]
+position = Vector2(2552.5, -1832)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume11(1)10" type="Sprite2D" parent="Shadows/2" unique_id=1607642838]
+position = Vector2(3140.5, -1630)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)7" type="Sprite2D" parent="Shadows/2" unique_id=1316462185]
+position = Vector2(1886.5, -2517)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume11(1)11" type="Sprite2D" parent="Shadows/2" unique_id=1169975805]
+position = Vector2(1927.5, -2779)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)10" type="Sprite2D" parent="Shadows/2" unique_id=35282153]
+position = Vector2(2111.5, -2554)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume8(5)6" type="Sprite2D" parent="Shadows/2" unique_id=75021807]
+position = Vector2(2235.5, -2356)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume10(1)11" type="Sprite2D" parent="Shadows/2" unique_id=64283076]
+position = Vector2(2336.5, -2117)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)8" type="Sprite2D" parent="Shadows/2" unique_id=414762991]
+position = Vector2(1803.5, -3096)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume13(1)11" type="Sprite2D" parent="Shadows/2" unique_id=802020975]
+position = Vector2(1877.5, -3229)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)12" type="Sprite2D" parent="Shadows/2" unique_id=383270089]
+position = Vector2(1858.5, -3454)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)12" type="Sprite2D" parent="Shadows/2" unique_id=1805404437]
+position = Vector2(2134.5, -2967)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume15(1)6" type="Sprite2D" parent="Shadows/2" unique_id=1507174546]
+position = Vector2(2345.5, -2738)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume11(1)13" type="Sprite2D" parent="Shadows/2" unique_id=863565258]
+position = Vector2(2208.5, -3183)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)9" type="Sprite2D" parent="Shadows/2" unique_id=937530366]
+position = Vector2(2093.5, -3445)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume13(1)12" type="Sprite2D" parent="Shadows/2" unique_id=1162274982]
+position = Vector2(1854.5, -3735)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume8(5)7" type="Sprite2D" parent="Shadows/2" unique_id=797816569]
+position = Vector2(2171.5, -3808)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume9(2)10" type="Sprite2D" parent="Shadows/2" unique_id=1331675562]
+position = Vector2(2350.5, -3583)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume13(1)13" type="Sprite2D" parent="Shadows/2" unique_id=292511285]
+position = Vector2(2456.5, -3335)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume15(1)7" type="Sprite2D" parent="Shadows/2" unique_id=1445380682]
+position = Vector2(2497.5, -2935)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume10(1)13" type="Sprite2D" parent="Shadows/2" unique_id=880367480]
+position = Vector2(2431.5, -2551)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume8(5)8" type="Sprite2D" parent="Shadows/2" unique_id=1617189209]
+position = Vector2(2618.5, -2041)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume10(1)14" type="Sprite2D" parent="Shadows/2" unique_id=1455272486]
+position = Vector2(2532.5, -2283)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)11" type="Sprite2D" parent="Shadows/2" unique_id=224077296]
+position = Vector2(3417.5, -1879)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume13(1)14" type="Sprite2D" parent="Shadows/2" unique_id=1346004855]
+position = Vector2(3139.5, -1889)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)14" type="Sprite2D" parent="Shadows/2" unique_id=1989078107]
+position = Vector2(3751.5, -1889)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)15" type="Sprite2D" parent="Shadows/2" unique_id=1625164134]
+position = Vector2(4170.5, -1859)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)15" type="Sprite2D" parent="Shadows/2" unique_id=1294746774]
+position = Vector2(4569.5, -1889)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume15(1)8" type="Sprite2D" parent="Shadows/2" unique_id=1968093852]
+position = Vector2(4883.5, -1853)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume15(1)9" type="Sprite2D" parent="Shadows/2" unique_id=1066622209]
+position = Vector2(5343.5, -1894)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume11(1)15" type="Sprite2D" parent="Shadows/2" unique_id=1055263373]
+position = Vector2(4008.5, -2091)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)16" type="Sprite2D" parent="Shadows/2" unique_id=1716310962]
+position = Vector2(2836.5, -1909)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)16" type="Sprite2D" parent="Shadows/2" unique_id=553391638]
+position = Vector2(3604.5, -2131)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume15(1)10" type="Sprite2D" parent="Shadows/2" unique_id=934930064]
+position = Vector2(3200.5, -2116)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume9(2)12" type="Sprite2D" parent="Shadows/2" unique_id=74029443]
+position = Vector2(4322.5, -2101)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume11(1)17" type="Sprite2D" parent="Shadows/2" unique_id=1281249060]
+position = Vector2(4524.5, -2121)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)13" type="Sprite2D" parent="Shadows/2" unique_id=642938734]
+position = Vector2(4888.5, -2137)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume10(1)17" type="Sprite2D" parent="Shadows/2" unique_id=1992943933]
+position = Vector2(5317.5, -2227)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)14" type="Sprite2D" parent="Shadows/2" unique_id=1605773873]
+position = Vector2(6202.5, -1823)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume13(1)16" type="Sprite2D" parent="Shadows/2" unique_id=1709819701]
+position = Vector2(5924.5, -1833)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)18" type="Sprite2D" parent="Shadows/2" unique_id=1879556326]
+position = Vector2(6536.5, -1833)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)17" type="Sprite2D" parent="Shadows/2" unique_id=352818383]
+position = Vector2(6955.5, -1803)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)18" type="Sprite2D" parent="Shadows/2" unique_id=1222435745]
+position = Vector2(7354.5, -1833)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume15(1)11" type="Sprite2D" parent="Shadows/2" unique_id=1503009444]
+position = Vector2(7668.5, -1797)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume15(1)12" type="Sprite2D" parent="Shadows/2" unique_id=1487087465]
+position = Vector2(8128.5, -1838)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume11(1)19" type="Sprite2D" parent="Shadows/2" unique_id=2100491216]
+position = Vector2(6793.5, -2035)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)19" type="Sprite2D" parent="Shadows/2" unique_id=1389906640]
+position = Vector2(5621.5, -1853)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)20" type="Sprite2D" parent="Shadows/2" unique_id=1730834219]
+position = Vector2(6389.5, -2075)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume15(1)13" type="Sprite2D" parent="Shadows/2" unique_id=561070384]
+position = Vector2(5985.5, -2060)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume9(2)15" type="Sprite2D" parent="Shadows/2" unique_id=47671820]
+position = Vector2(7107.5, -2045)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume11(1)21" type="Sprite2D" parent="Shadows/2" unique_id=649628362]
+position = Vector2(7309.5, -2065)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)16" type="Sprite2D" parent="Shadows/2" unique_id=451902099]
+position = Vector2(7673.5, -2081)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume10(1)20" type="Sprite2D" parent="Shadows/2" unique_id=1295692125]
+position = Vector2(6705.5, -1616)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)17" type="Sprite2D" parent="Shadows/2" unique_id=688342982]
+position = Vector2(7291.5, -1364)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume13(1)18" type="Sprite2D" parent="Shadows/2" unique_id=2033271647]
+position = Vector2(7013.5, -1374)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)22" type="Sprite2D" parent="Shadows/2" unique_id=1725628982]
+position = Vector2(7625.5, -1374)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)19" type="Sprite2D" parent="Shadows/2" unique_id=734745053]
+position = Vector2(8044.5, -1344)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)21" type="Sprite2D" parent="Shadows/2" unique_id=2045809988]
+position = Vector2(8443.5, -1374)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume15(1)14" type="Sprite2D" parent="Shadows/2" unique_id=730964579]
+position = Vector2(8757.5, -1338)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume15(1)15" type="Sprite2D" parent="Shadows/2" unique_id=1252200364]
+position = Vector2(9217.5, -1379)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume11(1)23" type="Sprite2D" parent="Shadows/2" unique_id=509389599]
+position = Vector2(7882.5, -1576)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)22" type="Sprite2D" parent="Shadows/2" unique_id=84104503]
+position = Vector2(6710.5, -1394)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)24" type="Sprite2D" parent="Shadows/2" unique_id=1435960088]
+position = Vector2(7478.5, -1616)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume15(1)16" type="Sprite2D" parent="Shadows/2" unique_id=907007111]
+position = Vector2(7074.5, -1601)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume9(2)18" type="Sprite2D" parent="Shadows/2" unique_id=1495744636]
+position = Vector2(8196.5, -1586)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume11(1)25" type="Sprite2D" parent="Shadows/2" unique_id=720622580]
+position = Vector2(8398.5, -1606)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)19" type="Sprite2D" parent="Shadows/2" unique_id=1294569553]
+position = Vector2(8762.5, -1622)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume10(1)23" type="Sprite2D" parent="Shadows/2" unique_id=81780746]
+position = Vector2(6459.5, -1630)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)26" type="Sprite2D" parent="Shadows/2" unique_id=1826824589]
+position = Vector2(6174.5, -1580)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)20" type="Sprite2D" parent="Shadows/2" unique_id=1198810146]
+position = Vector2(6537.5, -1419)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume13(1)20" type="Sprite2D" parent="Shadows/2" unique_id=1401826947]
+position = Vector2(7315, -1136)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume8(5)9" type="Sprite2D" parent="Shadows/2" unique_id=1119999222]
+position = Vector2(6984, -1186)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume11(1)27" type="Sprite2D" parent="Shadows/2" unique_id=674104634]
+position = Vector2(7724, -1140)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)28" type="Sprite2D" parent="Shadows/2" unique_id=1985586332]
+position = Vector2(8128, -1140)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume15(1)17" type="Sprite2D" parent="Shadows/2" unique_id=1907703658]
+position = Vector2(8509, -1117)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume11(1)29" type="Sprite2D" parent="Shadows/2" unique_id=527906062]
+position = Vector2(8978, -1136)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)21" type="Sprite2D" parent="Shadows/2" unique_id=684142208]
+position = Vector2(9360, -1136)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume8(5)10" type="Sprite2D" parent="Shadows/2" unique_id=1129042966]
+position = Vector2(9700, -1145)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume11(1)30" type="Sprite2D" parent="Shadows/2" unique_id=884884039]
+position = Vector2(9972, -878)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)21" type="Sprite2D" parent="Shadows/2" unique_id=619147070]
+position = Vector2(10317, -852)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)24" type="Sprite2D" parent="Shadows/2" unique_id=404054893]
+position = Vector2(10549, -759)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)31" type="Sprite2D" parent="Shadows/2" unique_id=29520480]
+position = Vector2(10743, -438)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)22" type="Sprite2D" parent="Shadows/2" unique_id=332595]
+position = Vector2(10678, -641)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume10(1)25" type="Sprite2D" parent="Shadows/2" unique_id=892662805]
+position = Vector2(10754, -865)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)32" type="Sprite2D" parent="Shadows/2" unique_id=626593276]
+position = Vector2(10441, -996)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)33" type="Sprite2D" parent="Shadows/2" unique_id=1524041249]
+position = Vector2(10011, -1078)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)22" type="Sprite2D" parent="Shadows/2" unique_id=146903959]
+position = Vector2(10331, -1188)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)23" type="Sprite2D" parent="Shadows/2" unique_id=1851913045]
+position = Vector2(10776, -1055)
+rotation = 0.29175267
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)24" type="Sprite2D" parent="Shadows/2" unique_id=125121404]
+position = Vector2(10561, -1282)
+rotation = 0.29175267
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)25" type="Sprite2D" parent="Shadows/2" unique_id=1009451245]
+position = Vector2(10788.999, -1291.0005)
+rotation = -1.4180294
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)34" type="Sprite2D" parent="Shadows/2" unique_id=1955865943]
+position = Vector2(9632, -1304)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)26" type="Sprite2D" parent="Shadows/2" unique_id=560292619]
+position = Vector2(9953, -1285)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)26" type="Sprite2D" parent="Shadows/2" unique_id=983217613]
+position = Vector2(10229, -1368)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)27" type="Sprite2D" parent="Shadows/2" unique_id=1320668473]
+position = Vector2(10655, -1448)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)27" type="Sprite2D" parent="Shadows/2" unique_id=537867279]
+position = Vector2(10408, -1566)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)28" type="Sprite2D" parent="Shadows/2" unique_id=1610268209]
+position = Vector2(10120, -1568)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)35" type="Sprite2D" parent="Shadows/2" unique_id=279006300]
+position = Vector2(9790, -1528)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)36" type="Sprite2D" parent="Shadows/2" unique_id=683033589]
+position = Vector2(9408, -1594)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)37" type="Sprite2D" parent="Shadows/2" unique_id=1549008648]
+position = Vector2(9015, -1691)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)29" type="Sprite2D" parent="Shadows/2" unique_id=1643694451]
+position = Vector2(10655, -1896)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)38" type="Sprite2D" parent="Shadows/2" unique_id=133030934]
+position = Vector2(10849, -1575)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)23" type="Sprite2D" parent="Shadows/2" unique_id=774123043]
+position = Vector2(10784, -1778)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume10(1)30" type="Sprite2D" parent="Shadows/2" unique_id=1829022370]
+position = Vector2(10860, -2002)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)39" type="Sprite2D" parent="Shadows/2" unique_id=1877931739]
+position = Vector2(10547, -2133)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)40" type="Sprite2D" parent="Shadows/2" unique_id=1811890185]
+position = Vector2(10117, -2215)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)28" type="Sprite2D" parent="Shadows/2" unique_id=1009151830]
+position = Vector2(10437, -2325)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)29" type="Sprite2D" parent="Shadows/2" unique_id=1775887221]
+position = Vector2(10882, -2192)
+rotation = 0.29175267
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)30" type="Sprite2D" parent="Shadows/2" unique_id=2028971092]
+position = Vector2(10667, -2419)
+rotation = 0.29175267
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)31" type="Sprite2D" parent="Shadows/2" unique_id=2135267022]
+position = Vector2(10894.999, -2428.0005)
+rotation = -1.4180294
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)41" type="Sprite2D" parent="Shadows/2" unique_id=1118203890]
+position = Vector2(9738, -2441)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)31" type="Sprite2D" parent="Shadows/2" unique_id=101992335]
+position = Vector2(10059, -2422)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)32" type="Sprite2D" parent="Shadows/2" unique_id=281164344]
+position = Vector2(10335, -2505)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)32" type="Sprite2D" parent="Shadows/2" unique_id=1658527943]
+position = Vector2(10761, -2585)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)33" type="Sprite2D" parent="Shadows/2" unique_id=1493199480]
+position = Vector2(10514, -2703)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)33" type="Sprite2D" parent="Shadows/2" unique_id=1634637047]
+position = Vector2(10226, -2705)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)42" type="Sprite2D" parent="Shadows/2" unique_id=2119566322]
+position = Vector2(9896, -2665)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)43" type="Sprite2D" parent="Shadows/2" unique_id=392344220]
+position = Vector2(9514, -2731)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)44" type="Sprite2D" parent="Shadows/2" unique_id=1162143776]
+position = Vector2(9121, -2828)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)34" type="Sprite2D" parent="Shadows/2" unique_id=711548764]
+position = Vector2(11019, -2619)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)45" type="Sprite2D" parent="Shadows/2" unique_id=1118112492]
+position = Vector2(11213, -2298)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)24" type="Sprite2D" parent="Shadows/2" unique_id=1100283451]
+position = Vector2(11148, -2501)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume10(1)35" type="Sprite2D" parent="Shadows/2" unique_id=1072890036]
+position = Vector2(11224, -2725)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)46" type="Sprite2D" parent="Shadows/2" unique_id=349123705]
+position = Vector2(10911, -2856)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)47" type="Sprite2D" parent="Shadows/2" unique_id=988760117]
+position = Vector2(10481, -2938)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)34" type="Sprite2D" parent="Shadows/2" unique_id=727575332]
+position = Vector2(10801, -3048)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)35" type="Sprite2D" parent="Shadows/2" unique_id=1107708676]
+position = Vector2(11246, -2915)
+rotation = 0.29175267
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)36" type="Sprite2D" parent="Shadows/2" unique_id=1672786846]
+position = Vector2(11031, -3142)
+rotation = 0.29175267
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)37" type="Sprite2D" parent="Shadows/2" unique_id=606088160]
+position = Vector2(11258.999, -3151.0005)
+rotation = -1.4180294
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)48" type="Sprite2D" parent="Shadows/2" unique_id=1428563037]
+position = Vector2(10102, -3164)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)36" type="Sprite2D" parent="Shadows/2" unique_id=919420036]
+position = Vector2(10423, -3145)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)38" type="Sprite2D" parent="Shadows/2" unique_id=563735449]
+position = Vector2(10699, -3228)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)37" type="Sprite2D" parent="Shadows/2" unique_id=1023477717]
+position = Vector2(11125, -3308)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)39" type="Sprite2D" parent="Shadows/2" unique_id=398860075]
+position = Vector2(10878, -3426)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)38" type="Sprite2D" parent="Shadows/2" unique_id=353125622]
+position = Vector2(10590, -3428)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)49" type="Sprite2D" parent="Shadows/2" unique_id=1064439156]
+position = Vector2(10260, -3388)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)50" type="Sprite2D" parent="Shadows/2" unique_id=1533076074]
+position = Vector2(9878, -3454)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)51" type="Sprite2D" parent="Shadows/2" unique_id=433428776]
+position = Vector2(9485, -3551)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)39" type="Sprite2D" parent="Shadows/2" unique_id=28036907]
+position = Vector2(11944, -3079)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)52" type="Sprite2D" parent="Shadows/2" unique_id=343149550]
+position = Vector2(12138, -2758)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)25" type="Sprite2D" parent="Shadows/2" unique_id=1936393341]
+position = Vector2(12073, -2961)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume10(1)40" type="Sprite2D" parent="Shadows/2" unique_id=201839030]
+position = Vector2(12149, -3185)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)53" type="Sprite2D" parent="Shadows/2" unique_id=1240576585]
+position = Vector2(11836, -3316)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)54" type="Sprite2D" parent="Shadows/2" unique_id=711501855]
+position = Vector2(11406, -3398)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)40" type="Sprite2D" parent="Shadows/2" unique_id=1919151459]
+position = Vector2(11726, -3508)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)41" type="Sprite2D" parent="Shadows/2" unique_id=1107317831]
+position = Vector2(12171, -3375)
+rotation = 0.29175267
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)42" type="Sprite2D" parent="Shadows/2" unique_id=1998956144]
+position = Vector2(11956, -3602)
+rotation = 0.29175267
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)43" type="Sprite2D" parent="Shadows/2" unique_id=64146090]
+position = Vector2(12183.999, -3611.0005)
+rotation = -1.4180294
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)55" type="Sprite2D" parent="Shadows/2" unique_id=358086721]
+position = Vector2(11027, -3624)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)41" type="Sprite2D" parent="Shadows/2" unique_id=528382187]
+position = Vector2(11348, -3605)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)44" type="Sprite2D" parent="Shadows/2" unique_id=1465701286]
+position = Vector2(11624, -3688)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)42" type="Sprite2D" parent="Shadows/2" unique_id=1314987249]
+position = Vector2(12050, -3768)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)45" type="Sprite2D" parent="Shadows/2" unique_id=19819578]
+position = Vector2(11803, -3886)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)43" type="Sprite2D" parent="Shadows/2" unique_id=959126810]
+position = Vector2(11515, -3888)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)56" type="Sprite2D" parent="Shadows/2" unique_id=13626191]
+position = Vector2(11185, -3848)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)57" type="Sprite2D" parent="Shadows/2" unique_id=1316835655]
+position = Vector2(10803, -3914)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)58" type="Sprite2D" parent="Shadows/2" unique_id=1985893238]
+position = Vector2(10410, -4011)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)44" type="Sprite2D" parent="Shadows/2" unique_id=1075207266]
+position = Vector2(12844, -3564)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)59" type="Sprite2D" parent="Shadows/2" unique_id=1285947658]
+position = Vector2(13038, -3243)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)26" type="Sprite2D" parent="Shadows/2" unique_id=1197010273]
+position = Vector2(12973, -3446)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume10(1)45" type="Sprite2D" parent="Shadows/2" unique_id=408946376]
+position = Vector2(13049, -3670)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)60" type="Sprite2D" parent="Shadows/2" unique_id=1400748522]
+position = Vector2(12736, -3801)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)61" type="Sprite2D" parent="Shadows/2" unique_id=2092356617]
+position = Vector2(12306, -3883)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume13(1)46" type="Sprite2D" parent="Shadows/2" unique_id=651243761]
+position = Vector2(12626, -3993)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)47" type="Sprite2D" parent="Shadows/2" unique_id=1086657372]
+position = Vector2(13071, -3860)
+rotation = 0.29175267
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)48" type="Sprite2D" parent="Shadows/2" unique_id=879845763]
+position = Vector2(12856, -4087)
+rotation = 0.29175267
+texture = ExtResource("24_xuddt")
+
+[node name="Costume13(1)49" type="Sprite2D" parent="Shadows/2" unique_id=525676303]
+position = Vector2(13083.999, -4096.0005)
+rotation = -1.4180294
+texture = ExtResource("24_xuddt")
+
+[node name="Costume11(1)62" type="Sprite2D" parent="Shadows/2" unique_id=1676645464]
+position = Vector2(11927, -4109)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)46" type="Sprite2D" parent="Shadows/2" unique_id=1349552735]
+position = Vector2(12248, -4090)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)50" type="Sprite2D" parent="Shadows/2" unique_id=1013086847]
+position = Vector2(12524, -4173)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)47" type="Sprite2D" parent="Shadows/2" unique_id=1168899896]
+position = Vector2(12950, -4253)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)51" type="Sprite2D" parent="Shadows/2" unique_id=1698663636]
+position = Vector2(12703, -4371)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)48" type="Sprite2D" parent="Shadows/2" unique_id=412219613]
+position = Vector2(12415, -4373)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)63" type="Sprite2D" parent="Shadows/2" unique_id=7039052]
+position = Vector2(12085, -4333)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)64" type="Sprite2D" parent="Shadows/2" unique_id=527919285]
+position = Vector2(11703, -4399)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)65" type="Sprite2D" parent="Shadows/2" unique_id=913034239]
+position = Vector2(11310, -4496)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)49" type="Sprite2D" parent="Shadows/2" unique_id=662845820]
+position = Vector2(11498, -3163)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume9(2)27" type="Sprite2D" parent="Shadows/2" unique_id=569774851]
+position = Vector2(11705, -3047)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume10(1)50" type="Sprite2D" parent="Shadows/2" unique_id=725338097]
+position = Vector2(11523, -2844)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)52" type="Sprite2D" parent="Shadows/2" unique_id=209148667]
+position = Vector2(11776, -2718)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume10(1)51" type="Sprite2D" parent="Shadows/2" unique_id=385434528]
+position = Vector2(11548, -2571)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume11(1)66" type="Sprite2D" parent="Shadows/2" unique_id=254078292]
+position = Vector2(12428, -3021)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)28" type="Sprite2D" parent="Shadows/2" unique_id=486576980]
+position = Vector2(12665, -3249)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume8(5)11" type="Sprite2D" parent="Shadows/2" unique_id=2065249349]
+position = Vector2(12428, -3340)
+texture = ExtResource("20_gm7il")
+
+[node name="Costume15(1)18" type="Sprite2D" parent="Shadows/2" unique_id=1068961866]
+position = Vector2(12615, -3517)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume13(1)53" type="Sprite2D" parent="Shadows/2" unique_id=1709089553]
+position = Vector2(12357, -3547)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume15(1)19" type="Sprite2D" parent="Shadows/2" unique_id=1385741196]
+position = Vector2(13277, -3481)
+texture = ExtResource("25_qfsro")
+
+[node name="Costume10(1)52" type="Sprite2D" parent="Shadows/2" unique_id=1776602501]
+position = Vector2(13555, -3663)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)54" type="Sprite2D" parent="Shadows/2" unique_id=727955909]
+position = Vector2(13292, -3719)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume9(2)29" type="Sprite2D" parent="Shadows/2" unique_id=277464054]
+position = Vector2(13803, -3850)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume11(1)67" type="Sprite2D" parent="Shadows/2" unique_id=109233211]
+position = Vector2(13469, -3916)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume9(2)30" type="Sprite2D" parent="Shadows/2" unique_id=1194612250]
+position = Vector2(13995, -4042)
+texture = ExtResource("21_d8dyn")
+
+[node name="Costume11(1)68" type="Sprite2D" parent="Shadows/2" unique_id=753709721]
+position = Vector2(13439, -4164)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume11(1)69" type="Sprite2D" parent="Shadows/2" unique_id=2037506821]
+position = Vector2(14298, -4083)
+texture = ExtResource("22_o05k2")
+
+[node name="Costume10(1)53" type="Sprite2D" parent="Shadows/2" unique_id=1074706906]
+position = Vector2(10492, -1793)
+texture = ExtResource("23_stvfu")
+
+[node name="Costume13(1)55" type="Sprite2D" parent="Shadows/2" unique_id=1347305999]
+position = Vector2(10214, -1849)
+texture = ExtResource("24_xuddt")
+
+[node name="Costume9(2)31" type="Sprite2D" parent="Shadows/2" unique_id=764077768]
+position = Vector2(9865, -1808)
+texture = ExtResource("21_d8dyn")
 
 [node name="PlatformGreen" type="Marker2D" parent="." unique_id=872443834]
 position = Vector2(-983, 546)
@@ -2098,8 +3387,8 @@ position = Vector2(11576, -359)
 texture = ExtResource("26_espq1")
 
 [node name="Costume2(7)11" type="Sprite2D" parent="PlatformGreen/1" unique_id=1105056207]
-position = Vector2(11563.001, -646.99976)
-rotation = 2.0943952
+position = Vector2(11570.001, -628)
+rotation = 1.8325958
 texture = ExtResource("27_41wfy")
 
 [node name="Costume5(5)21" type="Sprite2D" parent="PlatformGreen/1" unique_id=1102823089]
@@ -2181,14 +3470,6 @@ texture = ExtResource("30_ofoxf")
 position = Vector2(1130, -1421)
 rotation = -3.1415927
 texture = ExtResource("28_a5y03")
-
-[node name="Costume21" type="Sprite2D" parent="PlatformGreen/1" unique_id=795060320]
-position = Vector2(1564, -2167)
-texture = ExtResource("25_2a174")
-
-[node name="Costume14(6)" type="Sprite2D" parent="PlatformGreen/1" unique_id=754906701]
-position = Vector2(1436, -2141)
-texture = ExtResource("26_sw1t4")
 
 [node name="Costume6(3)12" type="Sprite2D" parent="PlatformGreen/1" unique_id=1972472921]
 position = Vector2(901, -1677)
@@ -2569,12 +3850,11 @@ position = Vector2(1506.0001, 383)
 rotation = 0.2617995
 
 [node name="Path2D" type="Path2D" parent="." unique_id=1972955]
-visible = false
 position = Vector2(-144, -472)
 curve = SubResource("Curve2D_qf6rc")
 
 [node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=934215825]
-position = Vector2(7845.6133, 845.9537)
+position = Vector2(4683.574, -189.15858)
 progress = 8669.827
 rotates = false
 
@@ -2582,6 +3862,7 @@ rotates = false
 zoom = Vector2(0.6, 0.6)
 
 [node name="ColorRect" type="ColorRect" parent="Path2D/PathFollow2D/Camera2D" unique_id=200885095]
+visible = false
 offset_left = -1641.0
 offset_top = -904.0
 offset_right = 1644.0
